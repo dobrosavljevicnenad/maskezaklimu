@@ -200,7 +200,6 @@ export class MaskaDetailComponent implements OnInit, OnDestroy {
         url,
         priceCurrency: 'RSD',
         price,
-        priceValidUntil: '2027-12-31',
         availability: 'https://schema.org/InStock',
         itemCondition: 'https://schema.org/NewCondition',
         seller: {
@@ -211,7 +210,7 @@ export class MaskaDetailComponent implements OnInit, OnDestroy {
           '@type': 'OfferShippingDetails',
           shippingRate: {
             '@type': 'MonetaryAmount',
-            value: 0,
+            value: 1300,
             currency: 'RSD'
           },
           shippingDestination: {
@@ -222,14 +221,14 @@ export class MaskaDetailComponent implements OnInit, OnDestroy {
             '@type': 'ShippingDeliveryTime',
             handlingTime: {
               '@type': 'QuantitativeValue',
-              minValue: 1,
-              maxValue: 2,
+              minValue: 5,
+              maxValue: 7,
               unitCode: 'DAY'
             },
             transitTime: {
               '@type': 'QuantitativeValue',
-              minValue: 3,
-              maxValue: 5,
+              minValue: 1,
+              maxValue: 1,
               unitCode: 'DAY'
             }
           }
@@ -237,10 +236,7 @@ export class MaskaDetailComponent implements OnInit, OnDestroy {
         hasMerchantReturnPolicy: {
           '@type': 'MerchantReturnPolicy',
           applicableCountry: 'RS',
-          returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
-          merchantReturnDays: 14,
-          returnMethod: 'https://schema.org/ReturnByMail',
-          returnFees: 'https://schema.org/FreeReturn'
+          returnPolicyCategory: 'https://schema.org/MerchantReturnNotPermitted'
         }
       }
     };

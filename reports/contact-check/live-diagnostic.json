@@ -1,0 +1,98 @@
+{
+  "checkedAt": "2026-11-03T19:36:32.391Z",
+  "state": {
+    "url": "https://maskezaklimu.rs/kontakt",
+    "formClass": "!space-y-4 !bg-gray-50 !p-6 !rounded-xl !border ng-untouched ng-dirty ng-valid",
+    "disabled": false,
+    "fields": [
+      {
+        "id": "name",
+        "value": "TEST bez slanja",
+        "class": "!w-full !border !px-4 !py-2 !rounded !focus:!outline-none !focus:!ring-2 !focus:!ring-blue-500 ng-untouched ng-dirty ng-valid"
+      },
+      {
+        "id": "email",
+        "value": "test@example.com",
+        "class": "!w-full !border !px-4 !py-2 !rounded !focus:!outline-none !focus:!ring-2 !focus:!ring-blue-500 ng-untouched ng-dirty ng-valid"
+      },
+      {
+        "id": "phone",
+        "value": "TEST",
+        "class": "!w-full !border !px-4 !py-2 !rounded ng-untouched ng-dirty ng-valid"
+      },
+      {
+        "id": "message",
+        "value": "Provera validacije bez slanja.",
+        "class": "!w-full !border !px-4 !py-2 !rounded !resize-none ng-untouched ng-dirty ng-valid"
+      }
+    ],
+    "resources": [
+      {
+        "url": "https://www.googletagmanager.com/gtm.js?id=GTM-5FLR4QT4",
+        "duration": 260.70000000018626,
+        "bytes": 0
+      },
+      {
+        "url": "https://maskezaklimu.rs/chunk-MOISSZ6K.js",
+        "duration": 625,
+        "bytes": 8012
+      },
+      {
+        "url": "https://maskezaklimu.rs/chunk-FX5DDI6H.js",
+        "duration": 463.40000000037253,
+        "bytes": 909
+      },
+      {
+        "url": "https://maskezaklimu.rs/chunk-LR3CLEWN.js",
+        "duration": 463.79999999981374,
+        "bytes": 1427
+      },
+      {
+        "url": "https://maskezaklimu.rs/chunk-4INLDAZE.js",
+        "duration": 505.5,
+        "bytes": 20391
+      },
+      {
+        "url": "https://maskezaklimu.rs/chunk-7BDIIUJJ.js",
+        "duration": 566.2999999998137,
+        "bytes": 1102
+      },
+      {
+        "url": "https://maskezaklimu.rs/chunk-N5MQYJJN.js",
+        "duration": 459.30000000074506,
+        "bytes": 12323
+      },
+      {
+        "url": "https://maskezaklimu.rs/chunk-QJSSVDX7.js",
+        "duration": 628.8999999994412,
+        "bytes": 54300
+      },
+      {
+        "url": "https://maskezaklimu.rs/main-V5WIFIJX.js",
+        "duration": 201.6000000005588,
+        "bytes": 18344
+      },
+      {
+        "url": "https://maskezaklimu.rs/polyfills-FFHMD2TL.js",
+        "duration": 204,
+        "bytes": 12469
+      },
+      {
+        "url": "https://maskezaklimu.rs/chunk-ZY7J3NVS.js",
+        "duration": 159.29999999981374,
+        "bytes": 3370
+      },
+      {
+        "url": "https://maskezaklimu.rs/chunk-F44DAMJG.js",
+        "duration": 183.5,
+        "bytes": 1725
+      },
+      {
+        "url": "https://maskezaklimu.rs/chunk-SDOWZUGW.js",
+        "duration": 184.1000000005588,
+        "bytes": 7204
+      }
+    ]
+  },
+  "errors": []
+}

@@ -1,0 +1,64 @@
+:host {
+  --call-ink: #171717;
+  --call-paper: #fff;
+  --call-muted: #d6d3d1;
+  --call-ease: cubic-bezier(.23, 1, .32, 1);
+  display: block;
+}
+
+.call-dock {
+  bottom: 24px;
+  position: fixed;
+  right: 24px;
+  z-index: 45;
+}
+
+.call-shortcut {
+  align-items: center;
+  background: var(--call-ink);
+  border-radius: 999px;
+  color: var(--call-paper);
+  display: flex;
+  gap: 14px;
+  min-height: 64px;
+  padding: 12px 24px;
+  text-decoration: none;
+  touch-action: manipulation;
+  transition: transform 160ms var(--call-ease);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.call-icon { flex: 0 0 20px; }
+.call-copy { display: flex; flex-direction: column; gap: 3px; }
+.call-label { color: var(--call-muted); font-size: 13px; font-weight: 400; line-height: 1.25; }
+.call-number { font-size: 16px; font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1.25; white-space: nowrap; }
+.call-shortcut:active { transform: scale(.97); }
+.call-shortcut:focus-visible { outline: 2px solid var(--call-ink); outline-offset: 4px; transition: none; }
+.call-shortcut::selection { background: var(--call-paper); color: var(--call-ink); }
+
+@media (hover: hover) and (pointer: fine) {
+  .call-shortcut:hover { transform: translateY(-2px); }
+  .call-shortcut:active { transform: scale(.97); }
+}
+
+@media (max-width: 767px) {
+  :host { padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px)); }
+  .call-dock {
+    bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+    right: 16px;
+  }
+  .call-shortcut { gap: 10px; min-height: 48px; padding: 12px 18px; }
+  .call-copy { display: block; }
+  .call-label { color: var(--call-paper); font-size: 14px; font-weight: 500; white-space: nowrap; }
+  .call-number { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .call-shortcut { transition: none; }
+  .call-shortcut:hover, .call-shortcut:active { transform: none; }
+}
+
+@media print {
+  :host { padding-bottom: 0; }
+  .call-dock { display: none; }
+}

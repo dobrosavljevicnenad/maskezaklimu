@@ -1,7 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import emailjs from '@emailjs/browser';
 import { CommonModule } from '@angular/common';
-import { FormsModule } from '@angular/forms';
+import { FormsModule, NgForm } from '@angular/forms';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { SeoService } from '../../services/seo.service';
 
@@ -15,6 +15,9 @@ export class ContactComponent implements OnInit {
   constructor(private seo: SeoService, private route: ActivatedRoute) {}
 
   isCustomQuote = false;
+  isSending = false;
+  successMessage = '';
+  errorMessage = '';
 
   contact: any = {
     name: '',
@@ -59,31 +62,37 @@ export class ContactComponent implements OnInit {
     });
   }
 
-  sendMessage() {
-    if (!this.isContactFormComplete()) {
+  async sendMessage(form: NgForm): Promise<void> {
+    if (this.isSending) {
+      return;
+    }
+
+    this.successMessage = '';
+    this.errorMessage = '';
+    if (form.invalid || !this.isContactFormComplete()) {
+      form.form.markAllAsTouched();
+      this.errorMessage = 'Popunite ime, ispravnu email adresu, telefon i poruku pre slanja.';
       return;
     }
 
     const templateParams = {
-      name: this.contact.name,
-      email: this.contact.email,
-      phone: this.contact.phone,
-      message: this.contact.message
+      name: this.contact.name.trim(),
+      email: this.contact.email.trim(),
+      phone: this.contact.phone.trim(),
+      message: this.contact.message.trim()
     };
 
-    emailjs.send('service_gmail', 'template_8j5m935', templateParams, '_lXhY7X4MAMwrA-lj')
-      .then(() => {
-        alert('Poruka uspešno poslata!');
-        this.contact = {
-          name: '',
-          email: '',
-          phone: '',
-          message: ''
-        };
-      }, (error) => {
-        console.error('Greška pri slanju:', error);
-        alert('Došlo je do greške. Pokušajte ponovo.');
-      });
+    this.isSending = true;
+    try {
+      await emailjs.send('service_gmail', 'template_8j5m935', templateParams, '_lXhY7X4MAMwrA-lj');
+      this.successMessage = 'Vaš upit je poslat. Javićemo vam se na navedeni telefon ili email.';
+      this.contact = { name: '', email: '', phone: '', message: '' };
+      form.resetForm(this.contact);
+    } catch {
+      this.errorMessage = 'Upit nije poslat. Vaši podaci su sačuvani u formi. Pokušajte ponovo ili nas pozovite na 065 977 5995.';
+    } finally {
+      this.isSending = false;
+    }
   }
 
   isContactFormComplete(): boolean {

@@ -1,0 +1,119 @@
+{
+  "checkedAt": "2026-11-03T19:37:18.633Z",
+  "layout": [
+    {
+      "width": 360,
+      "route": "/",
+      "count": 1,
+      "href": "tel:+381659775995",
+      "visible": true,
+      "overflow": false,
+      "productCall": false
+    },
+    {
+      "width": 360,
+      "route": "/proizvod/dekorativna-maska-za-klimu-metalna-zastita-spoljna-jedinica-sitni-listovi",
+      "count": 1,
+      "href": "tel:+381659775995",
+      "visible": true,
+      "overflow": false,
+      "productCall": true
+    },
+    {
+      "width": 360,
+      "route": "/kontakt",
+      "count": 1,
+      "href": "tel:+381659775995",
+      "visible": true,
+      "overflow": false,
+      "productCall": false
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "count": 1,
+      "href": "tel:+381659775995",
+      "visible": true,
+      "overflow": false,
+      "productCall": false
+    },
+    {
+      "width": 390,
+      "route": "/proizvod/dekorativna-maska-za-klimu-metalna-zastita-spoljna-jedinica-sitni-listovi",
+      "count": 1,
+      "href": "tel:+381659775995",
+      "visible": true,
+      "overflow": false,
+      "productCall": true
+    },
+    {
+      "width": 390,
+      "route": "/kontakt",
+      "count": 1,
+      "href": "tel:+381659775995",
+      "visible": true,
+      "overflow": false,
+      "productCall": false
+    },
+    {
+      "width": 1280,
+      "route": "/",
+      "count": 1,
+      "href": "tel:+381659775995",
+      "visible": true,
+      "overflow": false,
+      "productCall": false
+    },
+    {
+      "width": 1280,
+      "route": "/proizvod/dekorativna-maska-za-klimu-metalna-zastita-spoljna-jedinica-sitni-listovi",
+      "count": 1,
+      "href": "tel:+381659775995",
+      "visible": true,
+      "overflow": false,
+      "productCall": true
+    },
+    {
+      "width": 1280,
+      "route": "/kontakt",
+      "count": 1,
+      "href": "tel:+381659775995",
+      "visible": true,
+      "overflow": false,
+      "productCall": false
+    }
+  ],
+  "narrow": {
+    "width": 136.5,
+    "height": 48,
+    "left": 167.5,
+    "right": 304,
+    "overflow": false,
+    "numberVisible": false
+  },
+  "keyboard": {
+    "focused": true,
+    "visible": true,
+    "outline": "2px"
+  },
+  "reducedMotion": {
+    "duration": "0s",
+    "transform": "none"
+  },
+  "mockedFailure": {
+    "calls": 1,
+    "error": "Upit nije poslat. Vaši podaci su sačuvani u formi. Pokušajte ponovo ili nas pozovite na 065 977 5995.Pozovi 065 977 5995",
+    "message": "Provera forme bez slanja."
+  },
+  "mockedSuccess": {
+    "calls": 2,
+    "status": "Vaš upit je poslat. Javićemo vam se na navedeni telefon ili email.",
+    "message": ""
+  },
+  "liveTest": {
+    "status": 200,
+    "text": "OK",
+    "alert": "Poruka uspešno poslata!",
+    "marker": "MASKE-CONTACT-20261103"
+  }
+}

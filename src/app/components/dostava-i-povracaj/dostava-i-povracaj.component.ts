@@ -14,7 +14,7 @@ export class DostavaIPovracajComponent implements OnInit {
   ngOnInit(): void {
     this.seo.updateSeo({
       title: 'Dostava i povraćaj – Maske za klimu | maskezaklimu.rs',
-      description: 'Dostava maski za klimu širom Srbije za 5–7 radnih dana. Plaćanje pouzećem. Povraćaj robe u roku od 14 dana bez dodatnih troškova.',
+      description: 'Maske za klimu izrađujemo po porudžbini za 5–7 radnih dana. Kurirska dostava širom Srbije iznosi 1.300 RSD, uz isporuku narednog radnog dana.',
       url: 'https://maskezaklimu.rs/dostava-i-povracaj',
       image: 'https://maskezaklimu.rs/assets/maska-za-klimu-sitni-listovi.webp'
     });
