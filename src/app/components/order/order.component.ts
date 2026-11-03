@@ -4,6 +4,7 @@ import emailjs from '@emailjs/browser';
 import { CommonModule } from '@angular/common';
 import { FormsModule, NgForm } from '@angular/forms';
 import { Meta, Title } from '@angular/platform-browser';
+import { AnalyticsService } from '../../services/analytics.service';
 
 @Component({
   selector: 'app-order',
@@ -28,7 +29,7 @@ export class OrderComponent implements OnInit {
   baseUrl: string = 'https://maskezaklimu.rs/';
   opisVelicine = opisVelicine;
 
-  constructor(private maskaService: MaskaService, private meta: Meta, private title: Title) {}
+  constructor(private maskaService: MaskaService, private meta: Meta, private title: Title, private analytics: AnalyticsService) {}
 
   ngOnInit(): void {
     this.cartProducts = this.maskaService.getCartProducts();
@@ -79,6 +80,7 @@ export class OrderComponent implements OnInit {
     try {
       await emailjs.send('service_gmail', 'template_n00s0ad', templateParams, '_lXhY7X4MAMwrA-lj');
       this.orderSent = true;
+      this.analytics.trackLead('order_request', this.cartProducts.reduce((count, product) => count + product.kolicina, 0));
     } catch {
       this.errorMessage = 'Zahtev za porudžbinu nije poslat. Podaci i korpa su sačuvani. Pokušajte ponovo ili nas pozovite na 065 977 5995.';
     } finally {

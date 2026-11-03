@@ -4,6 +4,7 @@ import { CommonModule } from '@angular/common';
 import { FormsModule, NgForm } from '@angular/forms';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { SeoService } from '../../services/seo.service';
+import { AnalyticsService } from '../../services/analytics.service';
 
 @Component({
   selector: 'app-contact',
@@ -12,7 +13,7 @@ import { SeoService } from '../../services/seo.service';
   templateUrl: './contact.component.html',
 })
 export class ContactComponent implements OnInit {
-  constructor(private seo: SeoService, private route: ActivatedRoute) {}
+  constructor(private seo: SeoService, private route: ActivatedRoute, private analytics: AnalyticsService) {}
 
   isCustomQuote = false;
   isSending = false;
@@ -85,6 +86,7 @@ export class ContactComponent implements OnInit {
     this.isSending = true;
     try {
       await emailjs.send('service_gmail', 'template_8j5m935', templateParams, '_lXhY7X4MAMwrA-lj');
+      this.analytics.trackLead(this.isCustomQuote ? 'custom_quote' : 'contact');
       this.successMessage = 'Vaš upit je poslat. Javićemo vam se na navedeni telefon ili email.';
       this.contact = { name: '', email: '', phone: '', message: '' };
       form.resetForm(this.contact);

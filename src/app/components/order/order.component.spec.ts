@@ -4,20 +4,23 @@ import { NgForm } from '@angular/forms';
 import emailjs from '@emailjs/browser';
 import { MaskaService } from '../../services/maska.service';
 import { OrderComponent } from './order.component';
+import { AnalyticsService } from '../../services/analytics.service';
 
 describe('OrderComponent', () => {
   let component: OrderComponent;
   let fixture: ComponentFixture<OrderComponent>;
   let form: NgForm;
   let send: jasmine.Spy;
+  let analytics: jasmine.SpyObj<AnalyticsService>;
 
   beforeEach(async () => {
+    analytics = jasmine.createSpyObj('AnalyticsService', ['trackLead']);
     await TestBed.configureTestingModule({
       imports: [OrderComponent],
       providers: [{ provide: MaskaService, useValue: {
         getCartProducts: () => [{ naziv: 'Sitni listovi', velicina: 'M', cena: 13480, popust: 0, kolicina: 2, boja: 'Bela', slika: [{ url: 'assets/test.webp', alt: 'Maska' }] }],
         getTotalPrice: () => 26960
-      } }]
+      } }, { provide: AnalyticsService, useValue: analytics }]
     })
     .compileComponents();
     
@@ -37,6 +40,7 @@ describe('OrderComponent', () => {
     await component.submitOrder(form);
     expect(send).not.toHaveBeenCalled();
     expect(component.orderSent).toBeFalse();
+    expect(analytics.trackLead).not.toHaveBeenCalled();
   });
 
   it('preserves the cart and customer details on failure', async () => {
@@ -44,6 +48,7 @@ describe('OrderComponent', () => {
     await component.submitOrder(form);
     expect(component.orderSent).toBeFalse();
     expect(component.errorMessage).toContain('nije poslat');
+    expect(analytics.trackLead).not.toHaveBeenCalled();
     expect(component.order.phone).toBe('0651234567');
     expect(component.cartProducts.length).toBe(1);
     expect(component.isSending).toBeFalse();
@@ -58,6 +63,7 @@ describe('OrderComponent', () => {
     expect(component.orderSent).toBeTrue();
     await component.submitOrder(form);
     expect(send).toHaveBeenCalledTimes(1);
+    expect(analytics.trackLead).toHaveBeenCalledOnceWith('order_request', 2);
   });
 
   it('prevents duplicate order requests while sending', async () => {
@@ -67,8 +73,10 @@ describe('OrderComponent', () => {
     await component.submitOrder(form);
     expect(send).toHaveBeenCalledTimes(1);
     expect(component.orderSent).toBeFalse();
+    expect(analytics.trackLead).not.toHaveBeenCalled();
     finish({ status: 200, text: 'OK' });
     await pending;
     expect(component.orderSent).toBeTrue();
+    expect(analytics.trackLead).toHaveBeenCalledOnceWith('order_request', 2);
   });
 });

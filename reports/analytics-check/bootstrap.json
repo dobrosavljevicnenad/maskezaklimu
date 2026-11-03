@@ -1,0 +1,32 @@
+[
+  {
+    "hostname": "maskezaklimu.rs",
+    "enabled": true,
+    "configurations": 1
+  },
+  {
+    "hostname": "www.maskezaklimu.rs",
+    "enabled": true,
+    "configurations": 1
+  },
+  {
+    "hostname": "localhost",
+    "enabled": false,
+    "configurations": 0
+  },
+  {
+    "hostname": "127.0.0.1",
+    "enabled": false,
+    "configurations": 0
+  },
+  {
+    "hostname": "preview.example.com",
+    "enabled": false,
+    "configurations": 0
+  },
+  {
+    "hostname": "maskezaklimu.rs.example.com",
+    "enabled": false,
+    "configurations": 0
+  }
+]

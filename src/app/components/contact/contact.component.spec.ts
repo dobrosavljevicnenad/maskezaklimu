@@ -6,19 +6,23 @@ import { of } from 'rxjs';
 import emailjs from '@emailjs/browser';
 import { SeoService } from '../../services/seo.service';
 import { ContactComponent } from './contact.component';
+import { AnalyticsService } from '../../services/analytics.service';
 
 describe('ContactComponent', () => {
   let component: ContactComponent;
   let fixture: ComponentFixture<ContactComponent>;
   let form: NgForm;
   let send: jasmine.Spy;
+  let analytics: jasmine.SpyObj<AnalyticsService>;
 
   beforeEach(async () => {
+    analytics = jasmine.createSpyObj('AnalyticsService', ['trackLead']);
     await TestBed.configureTestingModule({
       imports: [ContactComponent],
       providers: [
         { provide: ActivatedRoute, useValue: { queryParamMap: of(convertToParamMap({})), snapshot: {} } },
-        { provide: SeoService, useValue: jasmine.createSpyObj('SeoService', ['updateSeo', 'setJsonLd']) }
+        { provide: SeoService, useValue: jasmine.createSpyObj('SeoService', ['updateSeo', 'setJsonLd']) },
+        { provide: AnalyticsService, useValue: analytics }
       ]
     })
     .compileComponents();
@@ -41,6 +45,7 @@ describe('ContactComponent', () => {
     await fill('neispravan-email');
     await component.sendMessage(form);
     expect(send).not.toHaveBeenCalled();
+    expect(analytics.trackLead).not.toHaveBeenCalled();
     expect(form.controls['email'].touched).toBeTrue();
     expect(component.errorMessage).toContain('ispravnu email');
   });
@@ -64,6 +69,7 @@ describe('ContactComponent', () => {
     expect(component.contact.message).toBe('');
     expect(form.pristine).toBeTrue();
     expect(component.isSending).toBeFalse();
+    expect(analytics.trackLead).toHaveBeenCalledOnceWith('contact');
   });
 
   it('preserves the inquiry on failure and allows a retry', async () => {
@@ -72,6 +78,7 @@ describe('ContactComponent', () => {
     await component.sendMessage(form);
     expect(component.successMessage).toBe('');
     expect(component.errorMessage).toContain('Upit nije poslat');
+    expect(analytics.trackLead).not.toHaveBeenCalled();
     expect(component.contact.message).toContain('Molim ponudu');
     expect(component.isSending).toBeFalse();
     send.and.resolveTo({ status: 200, text: 'OK' });
@@ -79,6 +86,7 @@ describe('ContactComponent', () => {
     expect(send).toHaveBeenCalledTimes(2);
     expect(component.errorMessage).toBe('');
     expect(component.successMessage).not.toBe('');
+    expect(analytics.trackLead).toHaveBeenCalledOnceWith('contact');
   });
 
   it('prevents duplicate sends while the first request is pending', async () => {
@@ -90,8 +98,17 @@ describe('ContactComponent', () => {
     expect(component.successMessage).toBe('');
     await component.sendMessage(form);
     expect(send).toHaveBeenCalledTimes(1);
+    expect(analytics.trackLead).not.toHaveBeenCalled();
     finish({ status: 200, text: 'OK' });
     await pending;
     expect(component.isSending).toBeFalse();
+    expect(analytics.trackLead).toHaveBeenCalledOnceWith('contact');
+  });
+
+  it('distinguishes a custom quote from an ordinary contact inquiry', async () => {
+    await fill();
+    component.isCustomQuote = true;
+    await component.sendMessage(form);
+    expect(analytics.trackLead).toHaveBeenCalledOnceWith('custom_quote');
   });
 });

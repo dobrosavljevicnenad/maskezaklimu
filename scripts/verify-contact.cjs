@@ -6,7 +6,9 @@ const { spawn } = require('node:child_process');
 const express = require('express');
 const assert = require('node:assert/strict');
 const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
-const output = path.resolve(__dirname, '../reports/contact-check');
+const analyticsCheck = process.argv.includes('--analytics');
+if (analyticsCheck && process.argv.includes('--send-live-test')) throw new Error('Analytics verification never sends live inquiries.');
+const output = path.resolve(__dirname, analyticsCheck ? '../reports/analytics-check' : '../reports/contact-check');
 fs.mkdirSync(output, { recursive: true });
 
 async function connect(url) {
@@ -15,9 +17,15 @@ async function connect(url) {
   let id = 0;
   const pending = new Map();
   const events = [];
+  const handlers = new Map();
   ws.onmessage = event => {
     const message = JSON.parse(event.data);
-    if (!message.id) { events.push(message); return; }
+    if (!message.id) {
+      events.push(message);
+      const handler = handlers.get(message.method);
+      if (handler) Promise.resolve(handler(message.params)).catch(error => console.error(error));
+      return;
+    }
     const callbacks = pending.get(message.id);
     if (!callbacks) return;
     pending.delete(message.id);
@@ -25,6 +33,7 @@ async function connect(url) {
   };
   return {
     events,
+    on(method, handler) { handlers.set(method, handler); },
     command(method, params = {}) { return new Promise((resolve, reject) => { const current = ++id; pending.set(current, { resolve, reject }); ws.send(JSON.stringify({ id: current, method, params })); }); },
     close() { ws.close(); }
   };
@@ -55,6 +64,30 @@ async function connect(url) {
     const tabs = await (await fetch(`http://127.0.0.1:${port}/json/list`)).json();
     cdp = await connect(tabs.find(tab => tab.type === 'page').webSocketDebuggerUrl);
     await cdp.command('Page.enable');
+    const collected = [];
+    if (analyticsCheck) {
+      cdp.on('Fetch.requestPaused', async event => {
+        const url = new URL(event.request.url);
+        if (url.hostname.includes('google-analytics.com') || url.hostname === 'analytics.google.com') {
+          for (const line of (event.request.postData || '').split('\n')) {
+            const params = new URLSearchParams(url.search);
+            for (const [key, value] of new URLSearchParams(line.trim())) params.set(key, value);
+            if (params.get('en')) collected.push({
+              measurementId: params.get('tid'), event: params.get('en'),
+              page: params.get('dl'), leadType: params.get('ep.lead_type'),
+              phoneLocation: params.get('ep.phone_location'), itemCount: params.get('epn.item_count')
+            });
+          }
+        }
+        await cdp.command('Fetch.fulfillRequest', { requestId: event.requestId, responseCode: url.hostname === 'api.emailjs.com' ? 503 : 204, responseHeaders: [{ name: 'Access-Control-Allow-Origin', value: '*' }] });
+      });
+      await cdp.command('Fetch.enable', { patterns: [
+        { urlPattern: '*://*.google-analytics.com/*', requestStage: 'Request' },
+        { urlPattern: '*://analytics.google.com/*', requestStage: 'Request' },
+        { urlPattern: '*://*.google.com/ccm/*', requestStage: 'Request' },
+        { urlPattern: '*://api.emailjs.com/*', requestStage: 'Request' }
+      ] });
+    }
     const evaluate = async expression => {
       const result = await cdp.command('Runtime.evaluate', { expression, returnByValue: true, awaitPromise: true });
       if (result.exceptionDetails) throw new Error(JSON.stringify(result.exceptionDetails));
@@ -96,7 +129,7 @@ async function connect(url) {
         assert.equal(check.overflow, false, `Horizontal overflow: ${width} ${route}`);
         if (route === product) assert.equal(check.productCall, true);
         results.push({ width, route, ...check });
-        if (width === 390) {
+        if (width === 390 && !analyticsCheck) {
           const screenshot = await cdp.command('Page.captureScreenshot', { format: 'png' });
           fs.writeFileSync(path.join(output, route === '/' ? 'mobile-home.png' : route === product ? 'mobile-product.png' : 'mobile-contact.png'), Buffer.from(screenshot.data, 'base64'));
         }
@@ -120,6 +153,20 @@ async function connect(url) {
     assert.equal(reducedMotion.duration, '0s');
     assert.equal(reducedMotion.transform, 'none');
     await cdp.command('Emulation.setEmulatedMedia', { features: [] });
+    if (analyticsCheck) {
+      const phone = await evaluate(`(() => {
+        window.dataLayer = [];
+        const link = document.querySelector('.call-shortcut');
+        link.addEventListener('click', event => event.preventDefault());
+        link.querySelector('path').dispatchEvent(new MouseEvent('click',{bubbles:true,cancelable:true}));
+        const commands = window.dataLayer.filter(x => x[0] === 'event');
+        return commands.map(x => ({event:x[1],...x[2]}));
+      })()`);
+      assert.equal(phone.length, 1);
+      assert.equal(phone[0].event, 'phone_click');
+      assert.equal(phone[0].phone_location, 'floating_call');
+      assert.equal(await evaluate(`!!document.querySelector('script[src*="gtag/js"]')`), false, 'Local preview must not automatically load Analytics');
+    }
     // Exercise real Angular form and SDK with a mocked fetch: no messages sent.
     await evaluate(`(() => { window.__sendCalls = 0; window.__originalFetch = window.fetch; window.fetch = (url, options) => { if (String(url).includes('api.emailjs.com')) { window.__sendCalls++; return Promise.resolve(new Response('Service unavailable', {status: 500})); } return window.__originalFetch(url, options); }; const values = {name:'Test kupac',email:'test@example.com',phone:'0651234567',message:'Provera forme bez slanja.'}; for (const [id,value] of Object.entries(values)) { const input = document.getElementById(id); input.value=value; input.dispatchEvent(new Event('input',{bubbles:true})); } })()`);
     await delay(100);
@@ -129,6 +176,7 @@ async function connect(url) {
     assert.equal(failure.calls, 1);
     assert.match(failure.error, /Upit nije poslat/);
     assert.equal(failure.message, 'Provera forme bez slanja.');
+    if (analyticsCheck) assert.equal(await evaluate(`window.dataLayer.filter(x => x[0] === 'event' && x[1] === 'generate_lead').length`), 0);
     await evaluate(`window.fetch = (url, options) => { if (String(url).includes('api.emailjs.com')) { window.__sendCalls++; return Promise.resolve(new Response('OK', {status: 200})); } return window.__originalFetch(url, options); }; document.querySelector('app-contact form').dispatchEvent(new Event('submit', {bubbles:true,cancelable:true}));`);
     await delay(500);
     const success = await evaluate(`({calls:window.__sendCalls,status:document.querySelector('[role="status"]')?.textContent,message:document.getElementById('message').value})`);
@@ -136,6 +184,47 @@ async function connect(url) {
     assert.match(success.status, /upit je poslat/);
     assert.equal(success.message, '');
     const evidence = { checkedAt: new Date().toISOString(), layout: results, narrow, keyboard, reducedMotion, mockedFailure: failure, mockedSuccess: success };
+    if (analyticsCheck) {
+      const contactEvents = await evaluate(`window.dataLayer.filter(x => x[0] === 'event').map(x => ({event:x[1],...x[2]}))`);
+      assert.equal(contactEvents.filter(x => x.event === 'generate_lead' && x.lead_type === 'contact').length, 1);
+      assert.ok(!JSON.stringify(contactEvents).includes('test@example.com'));
+      assert.ok(!JSON.stringify(contactEvents).includes('0651234567'));
+      await evaluate(`localStorage.setItem('cart',JSON.stringify([['1-Bela-S',{productId:1,quantity:2,boja:'Bela',velicina:'S'}]]))`);
+      await navigate(base + '/order');
+      await evaluate(`(() => {
+        window.__originalFetch = window.fetch;
+        window.fetch = (url,options) => String(url).includes('api.emailjs.com') ? Promise.resolve(new Response('OK',{status:200})) : window.__originalFetch(url,options);
+        const values = {firstName:'Test',lastName:'Kupac',phone:'0651234567',address:'Test adresa bez slanja'};
+        for(const [id,value] of Object.entries(values)){const input=document.getElementById(id);input.value=value;input.dispatchEvent(new Event('input',{bubbles:true}));}
+      })()`);
+      await delay(200);
+      assert.equal(await evaluate(`document.querySelector('app-order button[type="submit"]').disabled`), false);
+      await evaluate(`document.querySelector('app-order form').dispatchEvent(new Event('submit',{bubbles:true,cancelable:true}))`);
+      await delay(300);
+      const orderEvents = await evaluate(`window.dataLayer.filter(x => x[0] === 'event').map(x => ({event:x[1],...x[2]}))`);
+      assert.equal(orderEvents.filter(x => x.event === 'generate_lead' && x.lead_type === 'order_request' && x.item_count === 2).length, 1);
+      assert.ok(!JSON.stringify(orderEvents).includes('Test adresa'));
+      const customEvents = [...contactEvents,...orderEvents];
+      // Load the real Google library only after every collection endpoint is intercepted.
+      // All collection requests below are fulfilled locally with 204, never sent to GA4.
+      await evaluate(`(() => {
+        window.dataLayer = [];
+        gtag('js',new Date());
+        gtag('config','G-SR3444GFCN',{send_page_view:false,debug_mode:true});
+        const tag=document.createElement('script');
+        tag.src='https://www.googletagmanager.com/gtag/js?id=G-SR3444GFCN';
+        document.head.appendChild(tag);
+      })()`);
+      for (const event of customEvents) {
+        const { event: name, ...parameters } = event;
+        await evaluate(`gtag('event',${JSON.stringify(name)},${JSON.stringify({...parameters,debug_mode:true})})`);
+      }
+      for (let i=0;i<80;i++){await delay(250);if(collected.filter(x=>x.event==='generate_lead').length>=2 && collected.some(x=>x.event==='phone_click'))break;}
+      assert.ok(collected.some(x=>x.measurementId==='G-SR3444GFCN' && x.event==='phone_click' && x.phoneLocation==='floating_call'), 'Google library must serialize the phone click');
+      assert.ok(collected.some(x=>x.event==='generate_lead' && x.leadType==='contact'), 'Google library must serialize the inquiry');
+      assert.ok(collected.some(x=>x.event==='generate_lead' && x.leadType==='order_request' && x.page.endsWith('/order')), 'Google library must serialize the order request on its actual page');
+      evidence.analytics = { customEvents, interceptedGa4Requests: collected, note:'Google library loaded for validation; collection requests intercepted and fulfilled locally. No Analytics hits or real orders sent.' };
+    }
     if (process.argv.includes('--send-live-test')) {
       // Use the public site's real browser origin and its existing contact template.
       await cdp.command('Page.navigate', { url: 'https://maskezaklimu.rs/kontakt' });

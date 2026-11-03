@@ -3,13 +3,20 @@
 <head>
   <meta charset="utf-8">
   <title>MASKE ZA KLIMU – Najpovoljnije cene | Izrada po meri | maskezaklimu.rs</title>
-  <!-- Google Tag Manager -->
-  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-  })(window,document,'script','dataLayer','GTM-5FLR4QT4');</script>
-  <!-- End Google Tag Manager -->
+  <!-- Google Analytics 4: load only on the public site, not on local previews. -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    (function(w,d,id){
+      if (!/^(www\.)?maskezaklimu\.rs$/i.test(w.location.hostname)) return;
+      gtag('js', new Date());
+      gtag('config', id);
+      var tag = d.createElement('script');
+      tag.async = true;
+      tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+      d.head.appendChild(tag);
+    })(window,document,'G-SR3444GFCN');
+  </script>
   <base href="/">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
@@ -240,10 +247,6 @@
 </head>
 
 <body class="mat-typography">
-  <!-- Google Tag Manager (noscript) -->
-  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5FLR4QT4"
-  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-  <!-- End Google Tag Manager (noscript) -->
   <app-root></app-root>
 
   <noscript>
