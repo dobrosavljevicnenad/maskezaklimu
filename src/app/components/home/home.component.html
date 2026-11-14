@@ -128,13 +128,75 @@
       </div>
     </div>
 
-    <div class="!mt-10 !text-center">
+    <div class="!mt-10 !flex !flex-col sm:!flex-row !items-stretch sm:!items-center !justify-center !gap-3 !text-center">
       <a
         routerLink="/galerija"
-        class="!inline-flex !items-center !rounded-full !bg-white !border !border-gray-200 !px-6 !py-3 !text-gray-900 !font-semibold !shadow-sm hover:!bg-gray-50 !transition"
+        class="!inline-flex !items-center !justify-center !rounded-full !bg-white !border !border-gray-200 !px-6 !py-3 !text-gray-900 !font-semibold !shadow-sm hover:!bg-gray-50 !transition focus-visible:!outline focus-visible:!outline-2 focus-visible:!outline-offset-4 focus-visible:!outline-gray-950"
       >
         Pogledaj celu galeriju
       </a>
+      <a
+        href="#kako-izmeriti-klimu"
+        (click)="$event.preventDefault(); measurementGuide.scrollIntoView()"
+        class="!inline-flex !items-center !justify-center !rounded-full !bg-gray-950 !px-6 !py-3 !text-white !font-semibold hover:!bg-gray-800 !transition-colors focus-visible:!outline focus-visible:!outline-2 focus-visible:!outline-offset-4 focus-visible:!outline-gray-950"
+      >
+        Kako izmeriti klima uređaj
+      </a>
+    </div>
+  </section>
+
+  <section #measurementGuide id="kako-izmeriti-klimu" class="measurement-guide !max-w-7xl !mx-auto !px-6 sm:!px-10 !py-8 !scroll-mt-24" aria-labelledby="merenje-title">
+    <div class="!bg-white !rounded-[2rem] !p-6 sm:!p-10">
+      <div class="!max-w-2xl !mb-8">
+        <h2 id="merenje-title" tabindex="-1" class="!text-3xl sm:!text-4xl !font-black !tracking-[-0.03em] !text-gray-950">Kako izmeriti klimu</h2>
+        <p class="!mt-4 !text-lg !text-gray-900 !leading-relaxed">Izmerite širinu, dubinu i visinu spoljne jedinice prema slikama. Kod dubine i visine obavezno obuhvatite i nosače.</p>
+      </div>
+
+      <div class="measurement-guide__figures">
+        <figure>
+          <img
+            src="assets/kako-izmeriti-sirinu-klime.webp"
+            srcset="assets/kako-izmeriti-sirinu-klime-480.webp 480w, assets/kako-izmeriti-sirinu-klime-800.webp 800w, assets/kako-izmeriti-sirinu-klime.webp 1200w"
+            sizes="(min-width: 1280px) 358px, (min-width: 1024px) calc((100vw - 208px) / 3), (min-width: 640px) calc(100vw - 160px), calc(100vw - 96px)"
+            alt="Merenje širine spoljne jedinice klima uređaja od krajnje leve do krajnje desne tačke"
+            width="1200" height="1200" loading="lazy" decoding="async"
+          />
+          <figcaption>
+            <h3 class="!text-2xl !font-bold !text-gray-950 !mt-5 !mb-2">Širina</h3>
+            <p class="!text-base !text-gray-900 !leading-relaxed">Merite od krajnje leve do krajnje desne tačke spoljne jedinice.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <img
+            src="assets/kako-izmeriti-dubinu-klime.webp"
+            srcset="assets/kako-izmeriti-dubinu-klime-480.webp 480w, assets/kako-izmeriti-dubinu-klime-800.webp 800w, assets/kako-izmeriti-dubinu-klime.webp 1200w"
+            sizes="(min-width: 1280px) 358px, (min-width: 1024px) calc((100vw - 208px) / 3), (min-width: 640px) calc(100vw - 160px), calc(100vw - 96px)"
+            alt="Merenje dubine spoljne jedinice klima uređaja od zida do kraja nosača"
+            width="1200" height="1200" loading="lazy" decoding="async"
+          />
+          <figcaption>
+            <h3 class="!text-2xl !font-bold !text-gray-950 !mt-5 !mb-2">Dubina</h3>
+            <p class="!text-base !text-gray-900 !leading-relaxed">Merite od zida do kraja nosača.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <img
+            src="assets/kako-izmeriti-visinu-klime.webp"
+            srcset="assets/kako-izmeriti-visinu-klime-480.webp 480w, assets/kako-izmeriti-visinu-klime-800.webp 800w, assets/kako-izmeriti-visinu-klime.webp 1200w"
+            sizes="(min-width: 1280px) 358px, (min-width: 1024px) calc((100vw - 208px) / 3), (min-width: 640px) calc(100vw - 160px), calc(100vw - 96px)"
+            alt="Merenje visine spoljne jedinice klima uređaja od vrha klime do donjeg dela nosača"
+            width="1200" height="1200" loading="lazy" decoding="async"
+          />
+          <figcaption>
+            <h3 class="!text-2xl !font-bold !text-gray-950 !mt-5 !mb-2">Visina</h3>
+            <p class="!text-base !text-gray-900 !leading-relaxed">Merite od vrha klime do donjeg dela nosača.</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <p class="!mt-8 !text-base !text-gray-900 !leading-relaxed">Zapišite sve tri mere u centimetrima i pošaljite ih uz fotografiju mesta montaže.
+        <a routerLink="/kontakt" class="!font-semibold !underline !underline-offset-4 hover:!text-gray-600 focus-visible:!outline focus-visible:!outline-2 focus-visible:!outline-offset-4 focus-visible:!outline-gray-950">Pošaljite mere za ponudu</a>.
+      </p>
     </div>
   </section>
 
@@ -151,16 +213,16 @@
             loading="lazy"
             class="!w-full !h-full !object-contain !max-h-[560px]"
           />
-          <figcaption class="!sr-only">Ilustrativni prikaz dimenzija dekorativne metalne maske za klimu.</figcaption>
+          <figcaption class="!sr-only">Primer maske za klimu u standardnoj S veličini, sa označenim dimenzijama.</figcaption>
         </figure>
 
         <div class="!p-8 sm:!p-10 lg:!p-12 !flex !flex-col !justify-center">
-          <p class="!text-sm !uppercase !tracking-[0.20em] !text-gray-400 !mb-3">Dimenzije bez nedoumica</p>
+          <p class="!text-sm !uppercase !tracking-[0.20em] !text-gray-400 !mb-3">Standardne dimenzije</p>
           <h2 id="dimenzije-title" class="!text-3xl sm:!text-4xl !font-black !tracking-[-0.03em] !mb-5">
-            Izmerite uređaj, mi prilagođavamo masku
+            Naša maska u S veličini
           </h2>
           <p class="!text-gray-200 !text-lg !leading-relaxed !mb-6">
-            Za ponudu su nam potrebne širina, visina i dubina vaše spoljne jedinice. Prikaz levo služi kao jednostavan vodič za merenje pre porudžbine.
+            Na ilustraciji je prikazan primer naše maske za klimu u standardnoj S veličini. Oznake prikazuju širinu, visinu i dubinu gotove maske.
           </p>
 
           <div class="!grid !grid-cols-3 !gap-3 !mb-6">
@@ -179,12 +241,12 @@
           </div>
 
           <p class="!text-sm !text-gray-300 !leading-relaxed !mb-7">
-            Ilustracija prikazuje standardnu S dimenziju: 900 × 650 × 440 mm. Dostupna je i M: 900 × 650 × 550 mm, a ostale dimenzije izrađujemo po meri.
+            Za veću dubinu dostupna je M veličina: 900 × 650 × 550 mm. Ostale dimenzije izrađujemo po meri.
           </p>
 
           <div class="!flex !flex-col sm:!flex-row !gap-3">
             <a routerLink="/maske-za-klimu-po-meri" class="!inline-flex !items-center !justify-center !rounded-full !bg-white !text-gray-950 !font-bold !py-3.5 !px-6 hover:!bg-gray-100 !transition">
-              Pošalji dimenzije za ponudu
+              Više o izradi po meri
             </a>
           </div>
         </div>
@@ -464,7 +526,8 @@
             <h3 class="!text-2xl !font-bold !text-gray-950 !mb-3">Kako izmeriti spoljnu jedinicu klima uređaja?</h3>
             <p class="!mb-3">
               Pre narudžbine <strong>maske za klimu</strong>, potrebno je izmeriti spoljnu jedinicu klima uređaja.
-              Merite tri dimenzije: <strong>širinu</strong>, <strong>visinu</strong> i <strong>dubinu</strong> (rastojanje od zida).
+              Merite <strong>širinu</strong> od krajnje leve do krajnje desne tačke uređaja, <strong>dubinu</strong> od zida do kraja nosača i <strong>visinu</strong> od vrha klime do donjeg dela nosača.
+              <a href="#kako-izmeriti-klimu" (click)="$event.preventDefault(); measurementGuide.scrollIntoView()" class="!underline !font-medium">Pogledajte uputstvo sa slikama.</a>
               Svaku masku radimo u dve standardne veličine: <strong>S (900 × 650 × 440 mm)</strong>, naš najprodavaniji format,
               i <strong>M (900 × 650 × 550 mm)</strong> za dublje spoljne jedinice – obe po istoj ceni.
             </p>
@@ -698,7 +761,7 @@
           </h3>
         </div>
         <p class="!text-gray-700 !leading-relaxed !pl-11">
-          Potrebno je izmeriti tri dimenzije spoljne jedinice: širinu, visinu i dubinu (rastojanje od zida).
+          Izmerite širinu od krajnje leve do krajnje desne tačke spoljne jedinice, dubinu od zida do kraja nosača i visinu od vrha klime do donjeg dela nosača.
           Te mere nam pošaljite telefonom ili putem kontakt forme, i izradićemo
           <strong>masku za klimu po meri</strong> tačno za vaš uređaj.
         </p>

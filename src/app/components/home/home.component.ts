@@ -168,6 +168,29 @@ export class HomeComponent implements OnInit {
       ]
     });
 
+    this.seo.setJsonLd('home-measurement-images-schema', {
+      '@context': 'https://schema.org',
+      '@type': 'ImageGallery',
+      '@id': 'https://maskezaklimu.rs/#kako-izmeriti-klimu',
+      name: 'Kako izmeriti spoljnu jedinicu klima uređaja',
+      url: 'https://maskezaklimu.rs/#kako-izmeriti-klimu',
+      inLanguage: 'sr-RS',
+      image: [
+        { file: 'kako-izmeriti-sirinu-klime', name: 'Kako izmeriti širinu klime', caption: 'Merite od krajnje leve do krajnje desne tačke spoljne jedinice klima uređaja.' },
+        { file: 'kako-izmeriti-dubinu-klime', name: 'Kako izmeriti dubinu klime', caption: 'Merite od zida do kraja nosača spoljne jedinice klima uređaja.' },
+        { file: 'kako-izmeriti-visinu-klime', name: 'Kako izmeriti visinu klime', caption: 'Merite od vrha klime do donjeg dela nosača.' }
+      ].map(image => ({
+        '@type': 'ImageObject',
+        url: `https://maskezaklimu.rs/assets/${image.file}.webp`,
+        contentUrl: `https://maskezaklimu.rs/assets/${image.file}.webp`,
+        name: image.name,
+        caption: image.caption,
+        width: 1200,
+        height: 1200,
+        encodingFormat: 'image/webp'
+      }))
+    });
+
     this.seo.setJsonLd('home-faq-schema', {
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
@@ -257,7 +280,7 @@ export class HomeComponent implements OnInit {
           name: 'Kako izmeriti spoljnu jedinicu klima uređaja za masku po meri?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Potrebno je izmeriti tri dimenzije spoljne jedinice: širinu, visinu i dubinu (rastojanje od zida). Te mere pošaljite telefonom ili putem kontakt forme, i izradićemo masku za klimu po meri tačno za vaš uređaj.'
+            text: 'Izmerite širinu od krajnje leve do krajnje desne tačke spoljne jedinice, dubinu od zida do kraja nosača i visinu od vrha klime do donjeg dela nosača. Te mere pošaljite telefonom ili putem kontakt forme, i izradićemo masku za klimu po meri tačno za vaš uređaj.'
           }
         },
         {

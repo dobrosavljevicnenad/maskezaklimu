@@ -6,7 +6,7 @@
   <!-- HOME – glavni autoritet -->
   <url>
     <loc>https://maskezaklimu.rs/</loc>
-    <lastmod>2026-08-06</lastmod>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -38,6 +38,15 @@
       <image:loc>https://maskezaklimu.rs/assets/maska_za_klimu_ostre_sare.webp</image:loc>
       <image:caption>Maska za klimu minimalističkog dizajna – metalne maske za klime za spoljne jedinice sa oštrim rezovima</image:caption>
       <image:title>Maske za klimu – minimalistička maska za klimu, model Oštre šare</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maskezaklimu.rs/assets/kako-izmeriti-sirinu-klime.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://maskezaklimu.rs/assets/kako-izmeriti-dubinu-klime.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://maskezaklimu.rs/assets/kako-izmeriti-visinu-klime.webp</image:loc>
     </image:image>
   </url>
 
