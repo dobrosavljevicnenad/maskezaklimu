@@ -1,0 +1,293 @@
+[
+  {
+    "width": 1440,
+    "hash": "",
+    "overflow": false,
+    "top": 96.25,
+    "headingTop": 168.25,
+    "headerBottom": 89,
+    "headingLines": 1,
+    "actionHeight": 44,
+    "gallery": true,
+    "contact": "/kontakt",
+    "images": [
+      {
+        "loaded": true,
+        "fit": "fill",
+        "width": 357.328125,
+        "height": 357.328125,
+        "naturalWidth": 358,
+        "naturalHeight": 358,
+        "alt": "Merenje širine spoljne jedinice klima uređaja od krajnje leve do krajnje desne tačke",
+        "currentSrc": "http://127.0.0.1:49904/assets/kako-izmeriti-sirinu-klime-480.webp",
+        "srcset": "assets/kako-izmeriti-sirinu-klime-480.webp 480w, assets/kako-izmeriti-sirinu-klime-800.webp 800w, assets/kako-izmeriti-sirinu-klime.webp 1200w",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "loaded": true,
+        "fit": "fill",
+        "width": 357.328125,
+        "height": 357.328125,
+        "naturalWidth": 358,
+        "naturalHeight": 358,
+        "alt": "Merenje dubine spoljne jedinice klima uređaja od zida do kraja nosača",
+        "currentSrc": "http://127.0.0.1:49904/assets/kako-izmeriti-dubinu-klime-480.webp",
+        "srcset": "assets/kako-izmeriti-dubinu-klime-480.webp 480w, assets/kako-izmeriti-dubinu-klime-800.webp 800w, assets/kako-izmeriti-dubinu-klime.webp 1200w",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "loaded": true,
+        "fit": "fill",
+        "width": 357.34375,
+        "height": 357.34375,
+        "naturalWidth": 358,
+        "naturalHeight": 358,
+        "alt": "Merenje visine spoljne jedinice klima uređaja od vrha klime do donjeg dela nosača",
+        "currentSrc": "http://127.0.0.1:49904/assets/kako-izmeriti-visinu-klime-480.webp",
+        "srcset": "assets/kako-izmeriti-visinu-klime-480.webp 480w, assets/kako-izmeriti-visinu-klime-800.webp 800w, assets/kako-izmeriti-visinu-klime.webp 1200w",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "ImageGallery",
+      "@id": "https://maskezaklimu.rs/#kako-izmeriti-klimu",
+      "name": "Kako izmeriti spoljnu jedinicu klima uređaja",
+      "url": "https://maskezaklimu.rs/#kako-izmeriti-klimu",
+      "inLanguage": "sr-RS",
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://maskezaklimu.rs/assets/kako-izmeriti-sirinu-klime.webp",
+          "contentUrl": "https://maskezaklimu.rs/assets/kako-izmeriti-sirinu-klime.webp",
+          "name": "Kako izmeriti širinu klime",
+          "caption": "Merite od krajnje leve do krajnje desne tačke spoljne jedinice klima uređaja.",
+          "width": 1200,
+          "height": 1200,
+          "encodingFormat": "image/webp"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://maskezaklimu.rs/assets/kako-izmeriti-dubinu-klime.webp",
+          "contentUrl": "https://maskezaklimu.rs/assets/kako-izmeriti-dubinu-klime.webp",
+          "name": "Kako izmeriti dubinu klime",
+          "caption": "Merite od zida do kraja nosača spoljne jedinice klima uređaja.",
+          "width": 1200,
+          "height": 1200,
+          "encodingFormat": "image/webp"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://maskezaklimu.rs/assets/kako-izmeriti-visinu-klime.webp",
+          "contentUrl": "https://maskezaklimu.rs/assets/kako-izmeriti-visinu-klime.webp",
+          "name": "Kako izmeriti visinu klime",
+          "caption": "Merite od vrha klime do donjeg dela nosača.",
+          "width": 1200,
+          "height": 1200,
+          "encodingFormat": "image/webp"
+        }
+      ]
+    },
+    "depthText": "Merite od zida do kraja nosača.",
+    "clip": {
+      "x": 0,
+      "y": 2194.25,
+      "width": 1440,
+      "height": 913.828125
+    }
+  },
+  {
+    "width": 768,
+    "hash": "",
+    "overflow": false,
+    "top": 95.5,
+    "headingTop": 167.5,
+    "headerBottom": 147,
+    "headingLines": 1,
+    "actionHeight": 44,
+    "gallery": true,
+    "contact": "/kontakt",
+    "images": [
+      {
+        "loaded": true,
+        "fit": "fill",
+        "width": 608,
+        "height": 608,
+        "naturalWidth": 608,
+        "naturalHeight": 608,
+        "alt": "Merenje širine spoljne jedinice klima uređaja od krajnje leve do krajnje desne tačke",
+        "currentSrc": "http://127.0.0.1:49904/assets/kako-izmeriti-sirinu-klime-800.webp",
+        "srcset": "assets/kako-izmeriti-sirinu-klime-480.webp 480w, assets/kako-izmeriti-sirinu-klime-800.webp 800w, assets/kako-izmeriti-sirinu-klime.webp 1200w",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "loaded": true,
+        "fit": "fill",
+        "width": 608,
+        "height": 608,
+        "naturalWidth": 608,
+        "naturalHeight": 608,
+        "alt": "Merenje dubine spoljne jedinice klima uređaja od zida do kraja nosača",
+        "currentSrc": "http://127.0.0.1:49904/assets/kako-izmeriti-dubinu-klime-800.webp",
+        "srcset": "assets/kako-izmeriti-dubinu-klime-480.webp 480w, assets/kako-izmeriti-dubinu-klime-800.webp 800w, assets/kako-izmeriti-dubinu-klime.webp 1200w",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "loaded": true,
+        "fit": "fill",
+        "width": 608,
+        "height": 608,
+        "naturalWidth": 608,
+        "naturalHeight": 608,
+        "alt": "Merenje visine spoljne jedinice klima uređaja od vrha klime do donjeg dela nosača",
+        "currentSrc": "http://127.0.0.1:49904/assets/kako-izmeriti-visinu-klime-800.webp",
+        "srcset": "assets/kako-izmeriti-visinu-klime-480.webp 480w, assets/kako-izmeriti-visinu-klime-800.webp 800w, assets/kako-izmeriti-visinu-klime.webp 1200w",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "ImageGallery",
+      "@id": "https://maskezaklimu.rs/#kako-izmeriti-klimu",
+      "name": "Kako izmeriti spoljnu jedinicu klima uređaja",
+      "url": "https://maskezaklimu.rs/#kako-izmeriti-klimu",
+      "inLanguage": "sr-RS",
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://maskezaklimu.rs/assets/kako-izmeriti-sirinu-klime.webp",
+          "contentUrl": "https://maskezaklimu.rs/assets/kako-izmeriti-sirinu-klime.webp",
+          "name": "Kako izmeriti širinu klime",
+          "caption": "Merite od krajnje leve do krajnje desne tačke spoljne jedinice klima uređaja.",
+          "width": 1200,
+          "height": 1200,
+          "encodingFormat": "image/webp"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://maskezaklimu.rs/assets/kako-izmeriti-dubinu-klime.webp",
+          "contentUrl": "https://maskezaklimu.rs/assets/kako-izmeriti-dubinu-klime.webp",
+          "name": "Kako izmeriti dubinu klime",
+          "caption": "Merite od zida do kraja nosača spoljne jedinice klima uređaja.",
+          "width": 1200,
+          "height": 1200,
+          "encodingFormat": "image/webp"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://maskezaklimu.rs/assets/kako-izmeriti-visinu-klime.webp",
+          "contentUrl": "https://maskezaklimu.rs/assets/kako-izmeriti-visinu-klime.webp",
+          "name": "Kako izmeriti visinu klime",
+          "caption": "Merite od vrha klime do donjeg dela nosača.",
+          "width": 1200,
+          "height": 1200,
+          "encodingFormat": "image/webp"
+        }
+      ]
+    },
+    "depthText": "Merite od zida do kraja nosača.",
+    "clip": {
+      "x": 0,
+      "y": 2737.5,
+      "width": 768,
+      "height": 2640.5
+    }
+  },
+  {
+    "width": 390,
+    "hash": "",
+    "overflow": false,
+    "top": 95.5625,
+    "headingTop": 151.5625,
+    "headerBottom": 81,
+    "headingLines": 1,
+    "actionHeight": 44,
+    "gallery": true,
+    "contact": "/kontakt",
+    "images": [
+      {
+        "loaded": true,
+        "fit": "fill",
+        "width": 294,
+        "height": 294,
+        "naturalWidth": 293,
+        "naturalHeight": 293,
+        "alt": "Merenje širine spoljne jedinice klima uređaja od krajnje leve do krajnje desne tačke",
+        "currentSrc": "http://127.0.0.1:49904/assets/kako-izmeriti-sirinu-klime-480.webp",
+        "srcset": "assets/kako-izmeriti-sirinu-klime-480.webp 480w, assets/kako-izmeriti-sirinu-klime-800.webp 800w, assets/kako-izmeriti-sirinu-klime.webp 1200w",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "loaded": true,
+        "fit": "fill",
+        "width": 294,
+        "height": 294,
+        "naturalWidth": 293,
+        "naturalHeight": 293,
+        "alt": "Merenje dubine spoljne jedinice klima uređaja od zida do kraja nosača",
+        "currentSrc": "http://127.0.0.1:49904/assets/kako-izmeriti-dubinu-klime-480.webp",
+        "srcset": "assets/kako-izmeriti-dubinu-klime-480.webp 480w, assets/kako-izmeriti-dubinu-klime-800.webp 800w, assets/kako-izmeriti-dubinu-klime.webp 1200w",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "loaded": true,
+        "fit": "fill",
+        "width": 294,
+        "height": 294,
+        "naturalWidth": 293,
+        "naturalHeight": 293,
+        "alt": "Merenje visine spoljne jedinice klima uređaja od vrha klime do donjeg dela nosača",
+        "currentSrc": "http://127.0.0.1:49904/assets/kako-izmeriti-visinu-klime-480.webp",
+        "srcset": "assets/kako-izmeriti-visinu-klime-480.webp 480w, assets/kako-izmeriti-visinu-klime-800.webp 800w, assets/kako-izmeriti-visinu-klime.webp 1200w",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "ImageGallery",
+      "@id": "https://maskezaklimu.rs/#kako-izmeriti-klimu",
+      "name": "Kako izmeriti spoljnu jedinicu klima uređaja",
+      "url": "https://maskezaklimu.rs/#kako-izmeriti-klimu",
+      "inLanguage": "sr-RS",
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://maskezaklimu.rs/assets/kako-izmeriti-sirinu-klime.webp",
+          "contentUrl": "https://maskezaklimu.rs/assets/kako-izmeriti-sirinu-klime.webp",
+          "name": "Kako izmeriti širinu klime",
+          "caption": "Merite od krajnje leve do krajnje desne tačke spoljne jedinice klima uređaja.",
+          "width": 1200,
+          "height": 1200,
+          "encodingFormat": "image/webp"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://maskezaklimu.rs/assets/kako-izmeriti-dubinu-klime.webp",
+          "contentUrl": "https://maskezaklimu.rs/assets/kako-izmeriti-dubinu-klime.webp",
+          "name": "Kako izmeriti dubinu klime",
+          "caption": "Merite od zida do kraja nosača spoljne jedinice klima uređaja.",
+          "width": 1200,
+          "height": 1200,
+          "encodingFormat": "image/webp"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://maskezaklimu.rs/assets/kako-izmeriti-visinu-klime.webp",
+          "contentUrl": "https://maskezaklimu.rs/assets/kako-izmeriti-visinu-klime.webp",
+          "name": "Kako izmeriti visinu klime",
+          "caption": "Merite od vrha klime do donjeg dela nosača.",
+          "width": 1200,
+          "height": 1200,
+          "encodingFormat": "image/webp"
+        }
+      ]
+    },
+    "depthText": "Merite od zida do kraja nosača.",
+    "clip": {
+      "x": 0,
+      "y": 4439.5625,
+      "width": 390,
+      "height": 1799
+    }
+  }
+]

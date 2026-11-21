@@ -1,0 +1,3365 @@
+{
+ "url": "http://127.0.0.1:59173",
+ "at": "2026-11-14T08:57:00.109Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    0.99,
+    0.93,
+    0.77,
+    0.79,
+    0.84,
+    0.91,
+    0.68,
+    0.53,
+    0.53,
+    0.61,
+    0.48,
+    0.68
+   ],
+   "motion": {
+    "elements": 0,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 11750,
+     "screens": 13.1,
+     "words": 2397,
+     "img": 13,
+     "video": 0,
+     "canvas": 0,
+     "svg": 3,
+     "sections": 13,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 12,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "maska-za-klimu-sitni-listovi.webp",
+      "maska-za-klimu-sitni-listovi.webp",
+      "dekorativna_maska_za_klimu_pravougaonici.webp",
+      "maska_za_klimu_krupni_listovi.webp",
+      "maska_za_klimu_haoticna_sara.webp",
+      "maska_za_klimu_kvadratici.webp",
+      "maska_za_klimu_ostre_sare.webp",
+      "merenje-klime-sirina.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [
+      "★"
+     ],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Maske za klimu koje ulepšavaju prostor i štite uređaj",
+     "words": 9,
+     "chars": 53,
+     "lines": 3,
+     "size": 72,
+     "vw": 5,
+     "font": "Roboto",
+     "weight": 900,
+     "tracking": -0.04,
+     "leading": 1,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "center",
+     "position": "center",
+     "widthRatio": 0.53,
+     "top": 276,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Maske za klimu koje ulepšavaju prostor i štite uređaj",
+     "words": 9,
+     "lines": 3,
+     "size": 72,
+     "font": "Roboto"
+    },
+    "headings": [
+     {
+      "text": "Maske za klimu koje ulepšavaju prostor i štite uređaj",
+      "words": 9,
+      "chars": 53,
+      "lines": 3,
+      "size": 72,
+      "vw": 5,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.53,
+      "top": 276,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Izaberite masku za klimu",
+      "words": 4,
+      "chars": 24,
+      "lines": 1,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.53,
+      "top": 1103,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Kako izmeriti klimu",
+      "words": 3,
+      "chars": 19,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.47,
+      "top": 2338,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Izmerite uređaj, mi prilagođavamo masku",
+      "words": 5,
+      "chars": 39,
+      "lines": 2,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.35,
+      "top": 3220,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Maska za klimu cena",
+      "words": 4,
+      "chars": 19,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.35,
+      "top": 3847,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Zašto naše maske za klimu?",
+      "words": 5,
+      "chars": 26,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.35,
+      "top": 3848,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Dekorativna maska za klimu „Sitni listovi”",
+      "words": 6,
+      "chars": 42,
+      "lines": 2,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.35,
+      "top": 4401,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Šta vas najviše zanima?",
+      "words": 4,
+      "chars": 23,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.53,
+      "top": 5090,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Sve o maskama za klimu",
+      "words": 5,
+      "chars": 22,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.62,
+      "top": 5803,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Vodič za kupovinu maske za klimu",
+      "words": 6,
+      "chars": 32,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.62,
+      "top": 6538,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Česta pitanja",
+      "words": 2,
+      "chars": 13,
+      "lines": 1,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.8,
+      "top": 8284,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Šta kažu naši kupci",
+      "words": 4,
+      "chars": 19,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.83,
+      "top": 10073,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Potrebna vam je maska za klimu?",
+      "words": 6,
+      "chars": 31,
+      "lines": 1,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.75,
+      "top": 10916,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 13,
+     "maxLines": 3,
+     "over2Lines": 1,
+     "statements": 0,
+     "centered": 7,
+     "medianWords": 5,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Roboto",
+       "share": 0.99,
+       "mono": false
+      },
+      {
+       "family": "Material Icons",
+       "share": 0.01,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      18,
+      20,
+      24,
+      36,
+      48,
+      72
+     ],
+     "sizeCount": 11,
+     "notLoaded": [],
+     "body": {
+      "font": "Roboto",
+      "size": 14,
+      "leading": 1.43,
+      "weight": 500,
+      "tracking": 0.018,
+      "contrast": 1.1
+     },
+     "measureChars": 48,
+     "max": {
+      "size": 72,
+      "vw": 5,
+      "font": "Roboto",
+      "text": "Maske za klimu koje i štite uređaj"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 21,
+     "microLabelShare": 0.017,
+     "microSamples": [
+      "Izrada",
+      "Materijal",
+      "Kontakt",
+      "Najtraženiji modeli",
+      "Dimenzije bez nedoumica",
+      "Širina"
+     ],
+     "upperShare": 0.02,
+     "centerShare": 0.14,
+     "smallText": 2
+    },
+    "eyebrows": [
+     {
+      "text": "Najtraženiji modeli",
+      "above": "Izaberite masku za klimu",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 1071
+     },
+     {
+      "text": "Dimenzije bez nedoumica",
+      "above": "Izmerite uređaj, mi prilagođavamo masku",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 3188
+     },
+     {
+      "text": "Cena i izrada",
+      "above": "Maska za klimu cena",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 3815
+     },
+     {
+      "text": "Prednosti",
+      "above": "Zašto naše maske za klimu?",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 3816
+     },
+     {
+      "text": "Istaknuti model",
+      "above": "Dekorativna maska za klimu „Sitni listov",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 4369
+     },
+     {
+      "text": "Brza navigacija",
+      "above": "Šta vas najviše zanima?",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 5058
+     },
+     {
+      "text": "O proizvodu",
+      "above": "Sve o maskama za klimu",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 5771
+     },
+     {
+      "text": "Sve što treba da znate",
+      "above": "Vodič za kupovinu maske za klimu",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 6506
+     },
+     {
+      "text": "FAQ",
+      "above": "Česta pitanja",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 8252
+     },
+     {
+      "text": "Utisci kupaca",
+      "above": "Šta kažu naši kupci",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 10041
+     },
+     {
+      "text": "Kontakt",
+      "above": "Potrebna vam je maska za klimu?",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 10884
+     }
+    ],
+    "numbered": [
+     {
+      "text": "01",
+      "size": 18,
+      "top": 6618
+     },
+     {
+      "text": "02",
+      "size": 18,
+      "top": 6956
+     },
+     {
+      "text": "03",
+      "size": 18,
+      "top": 7305
+     },
+     {
+      "text": "04",
+      "size": 18,
+      "top": 7801
+     }
+    ],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#f5f6f7",
+       "top": 89,
+       "hsl": {
+        "h": 210,
+        "s": 0.11,
+        "l": 0.96
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 2298,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#111827",
+       "top": 3140,
+       "hsl": {
+        "h": 221,
+        "s": 0.39,
+        "l": 0.11
+       }
+      },
+      {
+       "color": "#f3f4f6",
+       "top": 11214,
+       "hsl": {
+        "h": 220,
+        "s": 0.14,
+        "l": 0.96
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#374151",
+       "share": 0.53
+      },
+      {
+       "color": "#6b7280",
+       "share": 0.13
+      },
+      {
+       "color": "#030712",
+       "share": 0.1
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.07
+      },
+      {
+       "color": "#d1d5db",
+       "share": 0.05
+      }
+     ],
+     "button": {
+      "bg": "#ffffff",
+      "hsl": {
+       "h": 0,
+       "s": 0,
+       "l": 1
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": [
+      {
+       "text": "shopping_cart",
+       "ratio": 2.5,
+       "need": 3,
+       "size": 24,
+       "fg": "#9ca3af",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "shopping_cart",
+       "ratio": 2.5,
+       "need": 3,
+       "size": 24,
+       "fg": "#9ca3af",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "shopping_cart",
+       "ratio": 2.5,
+       "need": 3,
+       "size": 24,
+       "fg": "#9ca3af",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "shopping_cart",
+       "ratio": 2.5,
+       "need": 3,
+       "size": 24,
+       "fg": "#9ca3af",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "shopping_cart",
+       "ratio": 2.5,
+       "need": 3,
+       "size": 24,
+       "fg": "#9ca3af",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "shopping_cart",
+       "ratio": 2.5,
+       "need": 3,
+       "size": 24,
+       "fg": "#9ca3af",
+       "bg": "#ffffff"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 13,
+     "inHero": 5,
+     "radius": "pill",
+     "height": 48,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "call Pozovi",
+      "photo_library Radovi",
+      "Pogledaj modele",
+      "Pozovi odmah: 065 977 5995",
+      "Pozovi nas 065 977 5995"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 42,
+     "shadowOverlay": 1,
+     "shadowSamples": [
+      "a.hidden.sm:inline-flex → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+      "p.!inline-flex.!items-center → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+      "a.!inline-flex.!justify-center → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 25",
+      "div.!rounded-[1.75rem].!bg-white → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0"
+     ],
+     "gradients": 2,
+     "scrims": 3,
+     "gradientSamples": [
+      "div.!absolute.!inset-0 → linear-gradient(rgba(15, 23, 42, 0.45), rgba(15, 23, 42, 0.58) 35%, rgba(15, 23, 42, 0.75))",
+      "div.!rounded-[2rem].!bg-gradient-to-br → linear-gradient(to right bottom, rgb(3, 7, 18), rgb(17, 24, 39), rgb(31, 41, 55))"
+     ],
+     "gradientText": 0,
+     "hairlines": 4,
+     "hairlineSamples": [
+      "header.sticky.top-0 1440px",
+      "div.!flex.!gap-5 896px",
+      "div.!flex.!gap-5 896px",
+      "div.!flex.!gap-5 896px"
+     ],
+     "outlinedBoxes": 52,
+     "dashed": 0,
+     "blurred": 6,
+     "roundedBoxes": 61,
+     "boxRadius": 28,
+     "squareMedia": 4,
+     "roundedMedia": 8,
+     "mediaRadius": 16,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 893
+      },
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 3920
+      },
+      {
+       "count": 9,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 5236
+      },
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 6037
+      },
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 7461
+      },
+      {
+       "count": 14,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 8372
+      },
+      {
+       "count": 6,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 10189
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.9
+     }
+    ],
+    "nav": {
+     "links": 12,
+     "fixed": true,
+     "height": 89,
+     "floatingPill": false,
+     "blur": true
+    },
+    "fontsLoaded": [
+     "roboto",
+     "material icons"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 11750,
+    "margins": {
+     "left": 140,
+     "right": 146
+    },
+    "sections": [
+     {
+      "sel": "app-home",
+      "tag": "app-home",
+      "top": 89,
+      "height": 11125,
+      "words": 2339,
+      "media": 12,
+      "middle": 0,
+      "heading": {
+       "text": "Maske za klimu koje",
+       "size": 72,
+       "tag": "h1"
+      },
+      "left": 120,
+      "right": 120,
+      "textLeft": 140,
+      "textRight": 140,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "app-footer",
+      "tag": "app-footer",
+      "top": 11214,
+      "height": 536,
+      "words": 87,
+      "media": 0,
+      "middle": 141,
+      "heading": {
+       "text": "Kontakt",
+       "size": 16,
+       "tag": "h3"
+      },
+      "left": 142,
+      "right": 147,
+      "textLeft": 142,
+      "textRight": 147,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Maske za klimu koje ulepšavaju prostor i štite uređaj",
+      "size": 72,
+      "top": 276,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 217,
+      "n": 13
+     },
+     {
+      "x": 344,
+      "n": 13
+     },
+     {
+      "x": 801,
+      "n": 13
+     },
+     {
+      "x": 160,
+      "n": 7
+     },
+     {
+      "x": 768,
+      "n": 7
+     },
+     {
+      "x": 140,
+      "n": 6
+     },
+     {
+      "x": 551,
+      "n": 6
+     },
+     {
+      "x": 961,
+      "n": 6
+     },
+     {
+      "x": 397,
+      "n": 2
+     },
+     {
+      "x": 815,
+      "n": 2
+     },
+     {
+      "x": 272,
+      "n": 1
+     },
+     {
+      "x": 601,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 78,
+    "bodySize": 14,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    1,
+    0.94,
+    0.79,
+    0.8,
+    0.77,
+    1,
+    0.81,
+    0.89,
+    0.94,
+    0.7,
+    0.64,
+    0.58
+   ],
+   "motion": {
+    "elements": 0,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 17599,
+     "screens": 17.2,
+     "words": 2388,
+     "img": 13,
+     "video": 0,
+     "canvas": 0,
+     "svg": 3,
+     "sections": 13,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 12,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "maska-za-klimu-sitni-listovi.webp",
+      "maska-za-klimu-sitni-listovi.webp",
+      "dekorativna_maska_za_klimu_pravougaonici.webp",
+      "maska_za_klimu_krupni_listovi.webp",
+      "maska_za_klimu_haoticna_sara.webp",
+      "maska_za_klimu_kvadratici.webp",
+      "maska_za_klimu_ostre_sare.webp",
+      "merenje-klime-sirina.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [
+      "★"
+     ],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Maske za klimu koje ulepšavaju prostor i štite uređaj",
+     "words": 9,
+     "chars": 53,
+     "lines": 3,
+     "size": 48,
+     "vw": 6.3,
+     "font": "Roboto",
+     "weight": 900,
+     "tracking": -0.04,
+     "leading": 1,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "center",
+     "position": "center",
+     "widthRatio": 0.9,
+     "top": 400,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Maske za klimu koje ulepšavaju prostor i štite uređaj",
+     "words": 9,
+     "lines": 3,
+     "size": 48,
+     "font": "Roboto"
+    },
+    "headings": [
+     {
+      "text": "Maske za klimu koje ulepšavaju prostor i štite uređaj",
+      "words": 9,
+      "chars": 53,
+      "lines": 3,
+      "size": 48,
+      "vw": 6.3,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 400,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Izaberite masku za klimu",
+      "words": 4,
+      "chars": 24,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1275,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Kako izmeriti klimu",
+      "words": 3,
+      "chars": 19,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 2996,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Izmerite uređaj, mi prilagođavamo masku",
+      "words": 5,
+      "chars": 39,
+      "lines": 2,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 5777,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Maska za klimu cena",
+      "words": 4,
+      "chars": 19,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 6397,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Zašto naše maske za klimu?",
+      "words": 5,
+      "chars": 26,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 6800,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Dekorativna maska za klimu „Sitni listovi”",
+      "words": 6,
+      "chars": 42,
+      "lines": 2,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 8031,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Šta vas najviše zanima?",
+      "words": 4,
+      "chars": 23,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 8637,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Sve o maskama za klimu",
+      "words": 5,
+      "chars": 22,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 9618,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Vodič za kupovinu maske za klimu",
+      "words": 6,
+      "chars": 32,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 10599,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Česta pitanja",
+      "words": 2,
+      "chars": 13,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 12783,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Šta kažu naši kupci",
+      "words": 4,
+      "chars": 19,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 15312,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Potrebna vam je maska za klimu?",
+      "words": 6,
+      "chars": 31,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 16503,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 13,
+     "maxLines": 3,
+     "over2Lines": 1,
+     "statements": 0,
+     "centered": 7,
+     "medianWords": 5,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Roboto",
+       "share": 0.99,
+       "mono": false
+      },
+      {
+       "family": "Material Icons",
+       "share": 0.01,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      12,
+      13,
+      14,
+      16,
+      18,
+      20,
+      24,
+      36,
+      48
+     ],
+     "sizeCount": 9,
+     "notLoaded": [],
+     "body": {
+      "font": "Roboto",
+      "size": 14,
+      "leading": 1.43,
+      "weight": 500,
+      "tracking": 0.018,
+      "contrast": 1.1
+     },
+     "measureChars": 40,
+     "max": {
+      "size": 48,
+      "vw": 6.3,
+      "font": "Roboto",
+      "text": "Maske za klimu koje i štite uređaj"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 21,
+     "microLabelShare": 0.017,
+     "microSamples": [
+      "Izrada",
+      "Materijal",
+      "Kontakt",
+      "Najtraženiji modeli",
+      "Dimenzije bez nedoumica",
+      "Širina"
+     ],
+     "upperShare": 0.02,
+     "centerShare": 0.14,
+     "smallText": 2
+    },
+    "eyebrows": [
+     {
+      "text": "Najtraženiji modeli",
+      "above": "Izaberite masku za klimu",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 1243
+     },
+     {
+      "text": "Dimenzije bez nedoumica",
+      "above": "Izmerite uređaj, mi prilagođavamo masku",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 5745
+     },
+     {
+      "text": "Cena i izrada",
+      "above": "Maska za klimu cena",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 6365
+     },
+     {
+      "text": "Prednosti",
+      "above": "Zašto naše maske za klimu?",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 6768
+     },
+     {
+      "text": "Istaknuti model",
+      "above": "Dekorativna maska za klimu „Sitni listov",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 7999
+     },
+     {
+      "text": "Brza navigacija",
+      "above": "Šta vas najviše zanima?",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 8605
+     },
+     {
+      "text": "O proizvodu",
+      "above": "Sve o maskama za klimu",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 9586
+     },
+     {
+      "text": "Sve što treba da znate",
+      "above": "Vodič za kupovinu maske za klimu",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 10567
+     },
+     {
+      "text": "FAQ",
+      "above": "Česta pitanja",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 12751
+     },
+     {
+      "text": "Utisci kupaca",
+      "above": "Šta kažu naši kupci",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 15280
+     },
+     {
+      "text": "Kontakt",
+      "above": "Potrebna vam je maska za klimu?",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 16471
+     }
+    ],
+    "numbered": [
+     {
+      "text": "01",
+      "size": 18,
+      "top": 10679
+     },
+     {
+      "text": "02",
+      "size": 18,
+      "top": 11104
+     },
+     {
+      "text": "03",
+      "size": 18,
+      "top": 11542
+     },
+     {
+      "text": "04",
+      "size": 18,
+      "top": 12191
+     }
+    ],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#f5f6f7",
+       "top": 147,
+       "hsl": {
+        "h": 210,
+        "s": 0.11,
+        "l": 0.96
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 2956,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#111827",
+       "top": 5176,
+       "hsl": {
+        "h": 221,
+        "s": 0.39,
+        "l": 0.11
+       }
+      },
+      {
+       "color": "#f3f4f6",
+       "top": 16806,
+       "hsl": {
+        "h": 220,
+        "s": 0.14,
+        "l": 0.96
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#374151",
+       "share": 0.53
+      },
+      {
+       "color": "#6b7280",
+       "share": 0.13
+      },
+      {
+       "color": "#030712",
+       "share": 0.1
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.07
+      },
+      {
+       "color": "#d1d5db",
+       "share": 0.05
+      }
+     ],
+     "button": {
+      "bg": "#ffffff",
+      "hsl": {
+       "h": 0,
+       "s": 0,
+       "l": 1
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": [
+      {
+       "text": "shopping_cart",
+       "ratio": 2.5,
+       "need": 3,
+       "size": 24,
+       "fg": "#9ca3af",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "shopping_cart",
+       "ratio": 2.5,
+       "need": 3,
+       "size": 24,
+       "fg": "#9ca3af",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "shopping_cart",
+       "ratio": 2.5,
+       "need": 3,
+       "size": 24,
+       "fg": "#9ca3af",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "shopping_cart",
+       "ratio": 2.5,
+       "need": 3,
+       "size": 24,
+       "fg": "#9ca3af",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "shopping_cart",
+       "ratio": 2.5,
+       "need": 3,
+       "size": 24,
+       "fg": "#9ca3af",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "shopping_cart",
+       "ratio": 2.5,
+       "need": 3,
+       "size": 24,
+       "fg": "#9ca3af",
+       "bg": "#ffffff"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 13,
+     "inHero": 5,
+     "radius": "pill",
+     "height": 48,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "call Pozovi",
+      "photo_library Radovi",
+      "Pogledaj modele",
+      "Pozovi odmah: 065 977 5995",
+      "Pozovi nas 065 977 5995"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 42,
+     "shadowOverlay": 1,
+     "shadowSamples": [
+      "a.hidden.sm:inline-flex → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+      "p.!inline-flex.!items-center → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+      "a.!inline-flex.!justify-center → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 25",
+      "div.!rounded-[1.75rem].!bg-white → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0"
+     ],
+     "gradients": 2,
+     "scrims": 3,
+     "gradientSamples": [
+      "div.!absolute.!inset-0 → linear-gradient(rgba(15, 23, 42, 0.45), rgba(15, 23, 42, 0.58) 35%, rgba(15, 23, 42, 0.75))",
+      "div.!rounded-[2rem].!bg-gradient-to-br → linear-gradient(to right bottom, rgb(3, 7, 18), rgb(17, 24, 39), rgb(31, 41, 55))"
+     ],
+     "gradientText": 0,
+     "hairlines": 4,
+     "hairlineSamples": [
+      "header.sticky.top-0 768px",
+      "div.!flex.!gap-5 606px",
+      "div.!flex.!gap-5 606px",
+      "div.!flex.!gap-5 606px"
+     ],
+     "outlinedBoxes": 52,
+     "dashed": 0,
+     "blurred": 6,
+     "roundedBoxes": 61,
+     "boxRadius": 28,
+     "squareMedia": 4,
+     "roundedMedia": 8,
+     "mediaRadius": 16,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 1065
+      },
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 6872
+      },
+      {
+       "count": 9,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 8783
+      },
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 9885
+      },
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 11756
+      },
+      {
+       "count": 14,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 12863
+      },
+      {
+       "count": 6,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 15428
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.9
+     }
+    ],
+    "nav": {
+     "links": 7,
+     "fixed": true,
+     "height": 147,
+     "floatingPill": false,
+     "blur": true
+    },
+    "fontsLoaded": [
+     "roboto",
+     "material icons"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 17599,
+    "margins": {
+     "left": 51,
+     "right": 54
+    },
+    "sections": [
+     {
+      "sel": "app-header",
+      "tag": "app-header",
+      "top": 0,
+      "height": 147,
+      "words": 10,
+      "media": 0,
+      "middle": 156,
+      "heading": {
+       "text": "call",
+       "size": 24,
+       "tag": "mat-icon"
+      },
+      "left": 24,
+      "right": 274,
+      "textLeft": 40,
+      "textRight": 274,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "app-home",
+      "tag": "app-home",
+      "top": 147,
+      "height": 16659,
+      "words": 2339,
+      "media": 11,
+      "middle": 0,
+      "heading": {
+       "text": "Maske za klimu koje",
+       "size": 48,
+       "tag": "h1"
+      },
+      "left": 40,
+      "right": 40,
+      "textLeft": 51,
+      "textRight": 51,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "app-footer",
+      "tag": "app-footer",
+      "top": 16806,
+      "height": 792,
+      "words": 87,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Kontakt",
+       "size": 16,
+       "tag": "h3"
+      },
+      "left": 96,
+      "right": 110,
+      "textLeft": 96,
+      "textRight": 110,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Maske za klimu koje ulepšavaju prostor i štite uređaj",
+      "size": 48,
+      "top": 400,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 80,
+      "n": 16
+     },
+     {
+      "x": 153,
+      "n": 14
+     },
+     {
+      "x": 113,
+      "n": 13
+     },
+     {
+      "x": 465,
+      "n": 13
+     },
+     {
+      "x": 60,
+      "n": 9
+     },
+     {
+      "x": 420,
+      "n": 9
+     },
+     {
+      "x": 206,
+      "n": 2
+     },
+     {
+      "x": 479,
+      "n": 2
+     }
+    ],
+    "leftBlocks": 78,
+    "bodySize": 14,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    0.97,
+    0.65,
+    0.83,
+    0.86,
+    0.93,
+    0.73,
+    0.74,
+    0.93,
+    1,
+    0.74,
+    0.84,
+    0.81
+   ],
+   "motion": {
+    "elements": 0,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 25539,
+     "screens": 30.3,
+     "words": 2381,
+     "img": 13,
+     "video": 0,
+     "canvas": 0,
+     "svg": 3,
+     "sections": 13,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 12,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "maska-za-klimu-sitni-listovi.webp",
+      "maska-za-klimu-sitni-listovi.webp",
+      "dekorativna_maska_za_klimu_pravougaonici.webp",
+      "maska_za_klimu_krupni_listovi.webp",
+      "maska_za_klimu_haoticna_sara.webp",
+      "maska_za_klimu_kvadratici.webp",
+      "maska_za_klimu_ostre_sare.webp",
+      "merenje-klime-sirina.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [
+      "★"
+     ],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Maske za klimu koje ulepšavaju prostor i štite uređaj",
+     "words": 9,
+     "chars": 53,
+     "lines": 3,
+     "size": 36,
+     "vw": 9.2,
+     "font": "Roboto",
+     "weight": 900,
+     "tracking": -0.04,
+     "leading": 0.95,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "center",
+     "position": "center",
+     "widthRatio": 0.88,
+     "top": 227,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Maske za klimu koje ulepšavaju prostor i štite uređaj",
+     "words": 9,
+     "lines": 3,
+     "size": 36,
+     "font": "Roboto"
+    },
+    "headings": [
+     {
+      "text": "shopping_cart",
+      "words": 1,
+      "chars": 13,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Material Icons",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.1,
+      "top": 20,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "info",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Material Icons",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.1,
+      "top": 20,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "Maske za klimu koje ulepšavaju prostor i štite uređaj",
+      "words": 9,
+      "chars": 53,
+      "lines": 3,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 227,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Izaberite masku za klimu",
+      "words": 4,
+      "chars": 24,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 1438,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "shopping_cart",
+      "words": 1,
+      "chars": 13,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Material Icons",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "right",
+      "widthRatio": 0.06,
+      "top": 1991,
+      "tag": "button",
+      "kind": "heading"
+     },
+     {
+      "text": "shopping_cart",
+      "words": 1,
+      "chars": 13,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Material Icons",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "right",
+      "widthRatio": 0.06,
+      "top": 2447,
+      "tag": "button",
+      "kind": "heading"
+     },
+     {
+      "text": "shopping_cart",
+      "words": 1,
+      "chars": 13,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Material Icons",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "right",
+      "widthRatio": 0.06,
+      "top": 2903,
+      "tag": "button",
+      "kind": "heading"
+     },
+     {
+      "text": "shopping_cart",
+      "words": 1,
+      "chars": 13,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Material Icons",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "right",
+      "widthRatio": 0.06,
+      "top": 3359,
+      "tag": "button",
+      "kind": "heading"
+     },
+     {
+      "text": "shopping_cart",
+      "words": 1,
+      "chars": 13,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Material Icons",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "right",
+      "widthRatio": 0.06,
+      "top": 3815,
+      "tag": "button",
+      "kind": "heading"
+     },
+     {
+      "text": "shopping_cart",
+      "words": 1,
+      "chars": 13,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Material Icons",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "right",
+      "widthRatio": 0.06,
+      "top": 4271,
+      "tag": "button",
+      "kind": "heading"
+     },
+     {
+      "text": "Kako izmeriti klimu",
+      "words": 3,
+      "chars": 19,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.75,
+      "top": 4568,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Širina",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Roboto",
+      "weight": 700,
+      "tracking": 0.009,
+      "leading": 1.33,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.75,
+      "top": 4984,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Dubina",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Roboto",
+      "weight": 700,
+      "tracking": 0.009,
+      "leading": 1.33,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.75,
+      "top": 5462,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Visina",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Roboto",
+      "weight": 700,
+      "tracking": 0.009,
+      "leading": 1.33,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.75,
+      "top": 5814,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Izmerite uređaj, mi prilagođavamo masku",
+      "words": 5,
+      "chars": 39,
+      "lines": 3,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.71,
+      "top": 6492,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Maska za klimu cena",
+      "words": 4,
+      "chars": 19,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.71,
+      "top": 7277,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Zašto naše maske za klimu?",
+      "words": 5,
+      "chars": 26,
+      "lines": 2,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.71,
+      "top": 7794,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Dekorativna maska za klimu „Sitni listovi”",
+      "words": 6,
+      "chars": 42,
+      "lines": 2,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.71,
+      "top": 9002,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Šta vas najviše zanima?",
+      "words": 4,
+      "chars": 23,
+      "lines": 2,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.71,
+      "top": 9911,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Sve o maskama za klimu",
+      "words": 5,
+      "chars": 22,
+      "lines": 2,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.71,
+      "top": 11519,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Vodič za kupovinu maske za klimu",
+      "words": 6,
+      "chars": 32,
+      "lines": 2,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.71,
+      "top": 13069,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Kako izmeriti spoljnu jedinicu klima uređaja?",
+      "words": 6,
+      "chars": 45,
+      "lines": 3,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Roboto",
+      "weight": 700,
+      "tracking": 0.009,
+      "leading": 1.33,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.54,
+      "top": 13181,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Kako odabrati pravi model maske za klimu?",
+      "words": 7,
+      "chars": 41,
+      "lines": 3,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Roboto",
+      "weight": 700,
+      "tracking": 0.009,
+      "leading": 1.33,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.54,
+      "top": 14168,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Kako se montira maska za klimu?",
+      "words": 6,
+      "chars": 31,
+      "lines": 2,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Roboto",
+      "weight": 700,
+      "tracking": 0.009,
+      "leading": 1.33,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.54,
+      "top": 15167,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Koliko traje maska za klimu i kako se održava?",
+      "words": 9,
+      "chars": 46,
+      "lines": 3,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Roboto",
+      "weight": 700,
+      "tracking": 0.009,
+      "leading": 1.33,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.54,
+      "top": 16462,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Česta pitanja",
+      "words": 2,
+      "chars": 13,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 17636,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Šta kažu naši kupci",
+      "words": 4,
+      "chars": 19,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 21937,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Potrebna vam je maska za klimu?",
+      "words": 6,
+      "chars": 31,
+      "lines": 2,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Roboto",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.71,
+      "top": 23914,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 28,
+     "maxLines": 3,
+     "over2Lines": 5,
+     "statements": 0,
+     "centered": 13,
+     "medianWords": 4,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Roboto",
+       "share": 0.99,
+       "mono": false
+      },
+      {
+       "family": "Material Icons",
+       "share": 0.01,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      12,
+      14,
+      16,
+      18,
+      20,
+      24,
+      30,
+      36
+     ],
+     "sizeCount": 8,
+     "notLoaded": [],
+     "body": {
+      "font": "Roboto",
+      "size": 14,
+      "leading": 1.43,
+      "weight": 500,
+      "tracking": 0.018,
+      "contrast": 1.1
+     },
+     "measureChars": 42,
+     "max": {
+      "size": 36,
+      "vw": 9.2,
+      "font": "Roboto",
+      "text": "Maske za klimu koje i štite uređaj"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 21,
+     "microLabelShare": 0.017,
+     "microSamples": [
+      "Izrada",
+      "Materijal",
+      "Kontakt",
+      "Najtraženiji modeli",
+      "Dimenzije bez nedoumica",
+      "Širina"
+     ],
+     "upperShare": 0.02,
+     "centerShare": 0.14,
+     "smallText": 2
+    },
+    "eyebrows": [
+     {
+      "text": "Najtraženiji modeli",
+      "above": "Izaberite masku za klimu",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 1406
+     },
+     {
+      "text": "Dimenzije bez nedoumica",
+      "above": "Izmerite uređaj, mi prilagođavamo masku",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 6460
+     },
+     {
+      "text": "Cena i izrada",
+      "above": "Maska za klimu cena",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 7245
+     },
+     {
+      "text": "Prednosti",
+      "above": "Zašto naše maske za klimu?",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 7762
+     },
+     {
+      "text": "Istaknuti model",
+      "above": "Dekorativna maska za klimu „Sitni listov",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 8970
+     },
+     {
+      "text": "Brza navigacija",
+      "above": "Šta vas najviše zanima?",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 9879
+     },
+     {
+      "text": "O proizvodu",
+      "above": "Sve o maskama za klimu",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 11487
+     },
+     {
+      "text": "Sve što treba da znate",
+      "above": "Vodič za kupovinu maske za klimu",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 13037
+     },
+     {
+      "text": "FAQ",
+      "above": "Česta pitanja",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 17604
+     },
+     {
+      "text": "Utisci kupaca",
+      "above": "Šta kažu naši kupci",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 21905
+     },
+     {
+      "text": "Kontakt",
+      "above": "Potrebna vam je maska za klimu?",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 23882
+     }
+    ],
+    "numbered": [
+     {
+      "text": "01",
+      "size": 16,
+      "top": 13181
+     },
+     {
+      "text": "02",
+      "size": 16,
+      "top": 14168
+     },
+     {
+      "text": "03",
+      "size": 16,
+      "top": 15167
+     },
+     {
+      "text": "04",
+      "size": 16,
+      "top": 16462
+     }
+    ],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#f5f6f7",
+       "top": 81,
+       "hsl": {
+        "h": 210,
+        "s": 0.11,
+        "l": 0.96
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 1618,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#111827",
+       "top": 6128,
+       "hsl": {
+        "h": 221,
+        "s": 0.39,
+        "l": 0.11
+       }
+      },
+      {
+       "color": "#f3f4f6",
+       "top": 24339,
+       "hsl": {
+        "h": 220,
+        "s": 0.14,
+        "l": 0.96
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#374151",
+       "share": 0.53
+      },
+      {
+       "color": "#6b7280",
+       "share": 0.13
+      },
+      {
+       "color": "#030712",
+       "share": 0.1
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.07
+      },
+      {
+       "color": "#d1d5db",
+       "share": 0.05
+      }
+     ],
+     "button": {
+      "bg": "#ffffff",
+      "hsl": {
+       "h": 0,
+       "s": 0,
+       "l": 1
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": [
+      {
+       "text": "shopping_cart",
+       "ratio": 2.5,
+       "need": 3,
+       "size": 24,
+       "fg": "#9ca3af",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "shopping_cart",
+       "ratio": 2.5,
+       "need": 3,
+       "size": 24,
+       "fg": "#9ca3af",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "shopping_cart",
+       "ratio": 2.5,
+       "need": 3,
+       "size": 24,
+       "fg": "#9ca3af",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "shopping_cart",
+       "ratio": 2.5,
+       "need": 3,
+       "size": 24,
+       "fg": "#9ca3af",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "shopping_cart",
+       "ratio": 2.5,
+       "need": 3,
+       "size": 24,
+       "fg": "#9ca3af",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "shopping_cart",
+       "ratio": 2.5,
+       "need": 3,
+       "size": 24,
+       "fg": "#9ca3af",
+       "bg": "#ffffff"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 11,
+     "inHero": 3,
+     "radius": "pill",
+     "height": 48,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Pogledaj modele",
+      "Pozovi odmah: 065 977 5995",
+      "Pozovi nas"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 41,
+     "shadowOverlay": 1,
+     "shadowSamples": [
+      "p.!inline-flex.!items-center → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+      "a.!inline-flex.!justify-center → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 25",
+      "div.!rounded-[1.75rem].!bg-white → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+      "div.!rounded-[1.75rem].!bg-white → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0"
+     ],
+     "gradients": 2,
+     "scrims": 3,
+     "gradientSamples": [
+      "div.!absolute.!inset-0 → linear-gradient(rgba(15, 23, 42, 0.45), rgba(15, 23, 42, 0.58) 35%, rgba(15, 23, 42, 0.75))",
+      "div.!rounded-[2rem].!bg-gradient-to-br → linear-gradient(to right bottom, rgb(3, 7, 18), rgb(17, 24, 39), rgb(31, 41, 55))"
+     ],
+     "gradientText": 0,
+     "hairlines": 4,
+     "hairlineSamples": [
+      "header.sticky.top-0 390px",
+      "div.!flex.!gap-5 276px",
+      "div.!flex.!gap-5 276px",
+      "div.!flex.!gap-5 276px"
+     ],
+     "outlinedBoxes": 45,
+     "dashed": 0,
+     "blurred": 6,
+     "roundedBoxes": 54,
+     "boxRadius": 28,
+     "squareMedia": 4,
+     "roundedMedia": 8,
+     "mediaRadius": 16,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 968
+      },
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 7898
+      },
+      {
+       "count": 9,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 10148
+      },
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 15559
+      },
+      {
+       "count": 14,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 17712
+      },
+      {
+       "count": 6,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 22073
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.9
+     }
+    ],
+    "nav": {
+     "links": 3,
+     "fixed": true,
+     "height": 81,
+     "floatingPill": false,
+     "blur": true
+    },
+    "fontsLoaded": [
+     "roboto",
+     "material icons"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 25539,
+    "margins": {
+     "left": 24,
+     "right": 24
+    },
+    "sections": [
+     {
+      "sel": "app-home",
+      "tag": "app-home",
+      "top": 81,
+      "height": 24258,
+      "words": 2339,
+      "media": 12,
+      "middle": 0,
+      "heading": {
+       "text": "Maske za klimu koje",
+       "size": 36,
+       "tag": "h1"
+      },
+      "left": 24,
+      "right": 24,
+      "textLeft": 24,
+      "textRight": 24,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "app-footer",
+      "tag": "app-footer",
+      "top": 24339,
+      "height": 1120,
+      "words": 87,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Kontakt",
+       "size": 16,
+       "tag": "h3"
+      },
+      "left": 61,
+      "right": 61,
+      "textLeft": 61,
+      "textRight": 61,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Maske za klimu koje ulepšavaju prostor i štite uređaj",
+      "size": 36,
+      "top": 227,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 93,
+      "n": 26
+     },
+     {
+      "x": 40,
+      "n": 21
+     },
+     {
+      "x": 121,
+      "n": 14
+     },
+     {
+      "x": 56,
+      "n": 13
+     },
+     {
+      "x": 174,
+      "n": 4
+     }
+    ],
+    "leftBlocks": 78,
+    "bodySize": 14,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 1440,
+   "message": "1 headline(s) wrap past two lines at 1440px: \"Maske za klimu koje ulepšavaju prostor i štite u\" → 3 lines (9 words, 72px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 36px or less."
+  },
+  {
+   "level": "FAIL",
+   "id": "eyebrow",
+   "width": 1440,
+   "message": "11 eyebrow/kicker label(s) above headings: \"Najtraženiji modeli\" above \"Izaberite masku za klimu\"; \"Dimenzije bez nedoumica\" above \"Izmerite uređaj, mi prilagođavamo masku\"; \"Cena i izrada\" above \"Maska za klimu cena\"; \"Prednosti\" above \"Zašto naše maske za klimu?\"; \"Istaknuti model\" above \"Dekorativna maska za klimu „Sitni listov\"",
+   "fix": "Delete them. If the label carried real information, fold it into the headline or the supporting sentence.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "numbering",
+   "width": 1440,
+   "message": "Decorative index numbers: \"01\", \"02\", \"03\", \"04\"",
+   "fix": "Remove them. If order truly matters, write it into the words (\"First, …\") or use a real <ol>.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "micro-label",
+   "width": 1440,
+   "message": "21 tiny uppercase letter-spaced labels (e.g. \"Izrada\", \"Materijal\", \"Kontakt\", \"Najtraženiji modeli\").",
+   "fix": "Use sentence-case text at a readable size, or delete the label.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "emoji",
+   "width": 1440,
+   "message": "Emoji in the page: ★",
+   "fix": "Remove. Use words or real imagery.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "gradient",
+   "width": 1440,
+   "message": "2 gradient fill(s): div.!absolute.!inset-0 → linear-gradient(rgba(15, 23, 42, 0.45), rgba(15, 23, 42, 0.58) 35%, rgba(15, 23, 42, 0.75)) | div.!rounded-[2rem].!bg-gradient-to-br → linear-gradient(to right bottom, rgb(3, 7, 18), rgb(17, 24, 39), rgb(31, 41, 55))",
+   "fix": "Use a flat colour or a real image. The only gradient allowed by default is a neutral scrim over a photo for legibility.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "shadow",
+   "width": 1440,
+   "message": "42 box-shadow(s) on elements at rest: a.hidden.sm:inline-flex → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0 | p.!inline-flex.!items-center → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0 | a.!inline-flex.!justify-center → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 25",
+   "fix": "Remove. Separate surfaces with a tone step or space. Shadows are for things that really float (menus, dialogs, sticky bars).",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "hairline",
+   "width": 1440,
+   "message": "4 thin rule(s)/divider line(s): header.sticky.top-0 1440px | div.!flex.!gap-5 896px | div.!flex.!gap-5 896px | div.!flex.!gap-5 896px",
+   "fix": "Delete. Separate with space, a tone change, or scale. Lines are only for real tables and form fields.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "outlined-box",
+   "width": 1440,
+   "message": "52 boxes drawn with a 1px outline.",
+   "fix": "Define a surface by its fill (one tone step from the page) or leave the content unboxed.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "glass",
+   "width": 1440,
+   "message": "6 backdrop-blur surfaces.",
+   "fix": "One blurred sticky bar at most; glass cards are a tell.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "card-rows",
+   "width": 1440,
+   "message": "7 rows of identical boxed cards.",
+   "fix": "Vary the composition; not every section is a card grid.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "contrast",
+   "width": 1440,
+   "message": "Unreadable text: \"shopping_cart\" 2.5:1 (#9ca3af on #ffffff); \"shopping_cart\" 2.5:1 (#9ca3af on #ffffff); \"shopping_cart\" 2.5:1 (#9ca3af on #ffffff); \"shopping_cart\" 2.5:1 (#9ca3af on #ffffff)",
+   "fix": "Raise contrast to at least 4.5:1 for text, 3:1 for large display.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "size-count",
+   "width": 1440,
+   "message": "11 different font sizes (12, 13, 14, 15, 16, 18, 20, 24, 36, 48, 72).",
+   "fix": "A page needs about five: display, heading, lead, body, small."
+  },
+  {
+   "level": "FAIL",
+   "id": "body-size",
+   "width": 1440,
+   "message": "Body text is 14px (the size most of the running text is set in).",
+   "fix": "Body copy 16–20px. Map small sizes from blueprints onto your body step.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "grey-body",
+   "width": 1440,
+   "message": "The running text is a soft grey on its ground (1.1:1).",
+   "fix": "Set body copy in the full ink (7:1 or more). Keep the muted ink for secondary notes; pages read thin and unfinished when everything is grey.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "small-text",
+   "width": 1440,
+   "message": "2 text block(s) under 13px.",
+   "fix": "Nothing meant to be read goes below 13px.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "ragged-edges",
+   "width": 1440,
+   "message": "Left-aligned text starts at 12 different lines (217px, 344px, 801px, 160px, 768px, 140px, 551px); the three most used hold only 50% of it.",
+   "fix": "Pick two or three anchor lines from the grid and start every heading and paragraph on one of them.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "still-page",
+   "width": 1440,
+   "message": "Only 0 element(s) moved while the page loaded and scrolled.",
+   "fix": "Build the motion layer (SKILL.md step 9, references/motion.md): the signature move, an entrance for the parts of every section, feedback on every control, and one moving picture. Transform and opacity only, with a reduced-motion fallback."
+  },
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 768,
+   "message": "1 headline(s) wrap past two lines at 768px: \"Maske za klimu koje ulepšavaju prostor i štite u\" → 3 lines (9 words, 48px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 32px or less."
+  },
+  {
+   "level": "FAIL",
+   "id": "covered-text",
+   "width": 768,
+   "message": "Large text lies under another element at some scroll position: \"Koliko traje maska za klimu i kako se održava?\" (screen 12, 25% hidden)",
+   "fix": "Nothing may sit on top of a headline or statement. Move the picture, shorten the pinned run, or raise the text above it (z-index) and give it a ground."
+  },
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 390,
+   "message": "5 headline(s) wrap past two lines at 390px: \"Maske za klimu koje ulepšavaju prostor i štite u\" → 3 lines (9 words, 36px); \"Izmerite uređaj, mi prilagođavamo masku\" → 3 lines (5 words, 30px); \"Kako izmeriti spoljnu jedinicu klima uređaja?\" → 3 lines (6 words, 24px); \"Kako odabrati pravi model maske za klimu?\" → 3 lines (7 words, 24px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 24px or less."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "C:\\Users\\Dell\\Desktop\\Desktop\\projekti\\maskezaklimu\\.taste-skill\\measuring\\desktop-fold.jpg",
+   "pages": [
+    "C:\\Users\\Dell\\Desktop\\Desktop\\projekti\\maskezaklimu\\.taste-skill\\measuring\\desktop-page-01.jpg",
+    "C:\\Users\\Dell\\Desktop\\Desktop\\projekti\\maskezaklimu\\.taste-skill\\measuring\\desktop-page-02.jpg",
+    "C:\\Users\\Dell\\Desktop\\Desktop\\projekti\\maskezaklimu\\.taste-skill\\measuring\\desktop-page-03.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "C:\\Users\\Dell\\Desktop\\Desktop\\projekti\\maskezaklimu\\.taste-skill\\measuring\\tablet-fold.jpg",
+   "pages": [
+    "C:\\Users\\Dell\\Desktop\\Desktop\\projekti\\maskezaklimu\\.taste-skill\\measuring\\tablet-page-01.jpg",
+    "C:\\Users\\Dell\\Desktop\\Desktop\\projekti\\maskezaklimu\\.taste-skill\\measuring\\tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "C:\\Users\\Dell\\Desktop\\Desktop\\projekti\\maskezaklimu\\.taste-skill\\measuring\\mobile-fold.jpg",
+   "pages": [
+    "C:\\Users\\Dell\\Desktop\\Desktop\\projekti\\maskezaklimu\\.taste-skill\\measuring\\mobile-page-01.jpg",
+    "C:\\Users\\Dell\\Desktop\\Desktop\\projekti\\maskezaklimu\\.taste-skill\\measuring\\mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

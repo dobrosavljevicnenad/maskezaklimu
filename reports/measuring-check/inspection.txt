@@ -1,0 +1,74 @@
+TASTESKILL · INSPECT   http://127.0.0.1:59173
+
+MEASURED (first viewport listed)
+  hero headline   "Maske za klimu koje ulepšavaju prostor i štite uređaj"  9 words · 3 line(s) · 72px (5vw) · Roboto 900 · tracking -0.04em · leading 1
+  @768px          3 line(s) · 48px
+  @390px          3 line(s) · 36px
+  typefaces       Roboto 99%
+  sizes in use    12 / 13 / 14 / 15 / 16 / 18 / 20 / 24 / 36 / 48 / 72 px   body 14px / 1.43
+  colour          page #ffffff · sections #f5f6f7 #ffffff #111827 #f3f4f6 · button #ffffff
+  page            13.1 screens · 2397 words · 13 images · hero media 90% img
+  headings        13 · longest 3 line(s) · median 5 words
+
+FAIL — fix every one of these
+  [headline-lines] @1440px  1 headline(s) wrap past two lines at 1440px: "Maske za klimu koje ulepšavaju prostor i štite u" → 3 lines (9 words, 72px)
+      → Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 36px or less.
+  [eyebrow] @1440px (+768, 390)  11 eyebrow/kicker label(s) above headings: "Najtraženiji modeli" above "Izaberite masku za klimu"; "Dimenzije bez nedoumica" above "Izmerite uređaj, mi prilagođavamo masku"; "Cena i izrada" above "Maska za klimu cena"; "Prednosti" above "Zašto naše maske za klimu?"; "Istaknuti model" above "Dekorativna maska za klimu „Sitni listov"
+      → Delete them. If the label carried real information, fold it into the headline or the supporting sentence.
+  [numbering] @1440px (+768, 390)  Decorative index numbers: "01", "02", "03", "04"
+      → Remove them. If order truly matters, write it into the words ("First, …") or use a real <ol>.
+  [micro-label] @1440px (+768, 390)  21 tiny uppercase letter-spaced labels (e.g. "Izrada", "Materijal", "Kontakt", "Najtraženiji modeli").
+      → Use sentence-case text at a readable size, or delete the label.
+  [emoji] @1440px (+768, 390)  Emoji in the page: ★
+      → Remove. Use words or real imagery.
+  [gradient] @1440px (+768, 390)  2 gradient fill(s): div.!absolute.!inset-0 → linear-gradient(rgba(15, 23, 42, 0.45), rgba(15, 23, 42, 0.58) 35%, rgba(15, 23, 42, 0.75)) | div.!rounded-[2rem].!bg-gradient-to-br → linear-gradient(to right bottom, rgb(3, 7, 18), rgb(17, 24, 39), rgb(31, 41, 55))
+      → Use a flat colour or a real image. The only gradient allowed by default is a neutral scrim over a photo for legibility.
+  [shadow] @1440px (+768, 390)  42 box-shadow(s) on elements at rest: a.hidden.sm:inline-flex → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0 | p.!inline-flex.!items-center → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0 | a.!inline-flex.!justify-center → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 25
+      → Remove. Separate surfaces with a tone step or space. Shadows are for things that really float (menus, dialogs, sticky bars).
+  [hairline] @1440px (+768, 390)  4 thin rule(s)/divider line(s): header.sticky.top-0 1440px | div.!flex.!gap-5 896px | div.!flex.!gap-5 896px | div.!flex.!gap-5 896px
+      → Delete. Separate with space, a tone change, or scale. Lines are only for real tables and form fields.
+  [outlined-box] @1440px (+768, 390)  52 boxes drawn with a 1px outline.
+      → Define a surface by its fill (one tone step from the page) or leave the content unboxed.
+  [contrast] @1440px (+768, 390)  Unreadable text: "shopping_cart" 2.5:1 (#9ca3af on #ffffff); "shopping_cart" 2.5:1 (#9ca3af on #ffffff); "shopping_cart" 2.5:1 (#9ca3af on #ffffff); "shopping_cart" 2.5:1 (#9ca3af on #ffffff)
+      → Raise contrast to at least 4.5:1 for text, 3:1 for large display.
+  [body-size] @1440px (+768, 390)  Body text is 14px (the size most of the running text is set in).
+      → Body copy 16–20px. Map small sizes from blueprints onto your body step.
+  [still-page] @1440px  Only 0 element(s) moved while the page loaded and scrolled.
+      → Build the motion layer (SKILL.md step 9, references/motion.md): the signature move, an entrance for the parts of every section, feedback on every control, and one moving picture. Transform and opacity only, with a reduced-motion fallback.
+  [headline-lines] @768px  1 headline(s) wrap past two lines at 768px: "Maske za klimu koje ulepšavaju prostor i štite u" → 3 lines (9 words, 48px)
+      → Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 32px or less.
+  [covered-text] @768px  Large text lies under another element at some scroll position: "Koliko traje maska za klimu i kako se održava?" (screen 12, 25% hidden)
+      → Nothing may sit on top of a headline or statement. Move the picture, shorten the pinned run, or raise the text above it (z-index) and give it a ground.
+  [headline-lines] @390px  5 headline(s) wrap past two lines at 390px: "Maske za klimu koje ulepšavaju prostor i štite u" → 3 lines (9 words, 36px); "Izmerite uređaj, mi prilagođavamo masku" → 3 lines (5 words, 30px); "Kako izmeriti spoljnu jedinicu klima uređaja?" → 3 lines (6 words, 24px); "Kako odabrati pravi model maske za klimu?" → 3 lines (7 words, 24px)
+      → Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 24px or less.
+
+WARN — fix, or be able to defend
+  [glass] @1440px (+768, 390)  6 backdrop-blur surfaces.
+      → One blurred sticky bar at most; glass cards are a tell.
+  [card-rows] @1440px (+768, 390)  7 rows of identical boxed cards.
+      → Vary the composition; not every section is a card grid.
+  [size-count] @1440px  11 different font sizes (12, 13, 14, 15, 16, 18, 20, 24, 36, 48, 72).
+      → A page needs about five: display, heading, lead, body, small.
+  [grey-body] @1440px (+768, 390)  The running text is a soft grey on its ground (1.1:1).
+      → Set body copy in the full ink (7:1 or more). Keep the muted ink for secondary notes; pages read thin and unfinished when everything is grey.
+  [no-footage] @1440px  No video anywhere on the page.
+      → Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject.
+  [small-text] @1440px (+768, 390)  2 text block(s) under 13px.
+      → Nothing meant to be read goes below 13px.
+  [ragged-edges] @1440px (+768)  Left-aligned text starts at 12 different lines (217px, 344px, 801px, 160px, 768px, 140px, 551px); the three most used hold only 50% of it.
+      → Pick two or three anchor lines from the grid and start every heading and paragraph on one of them.
+
+LOOK AT THE RENDER — open these with your image viewer / Read tool before saying anything about quality:
+  desktop 1440px  .taste-skill/measuring/desktop-fold.jpg
+                  .taste-skill/measuring/desktop-page-01.jpg
+                  .taste-skill/measuring/desktop-page-02.jpg
+                  .taste-skill/measuring/desktop-page-03.jpg
+  tablet 768px    .taste-skill/measuring/tablet-fold.jpg
+                  .taste-skill/measuring/tablet-page-01.jpg
+                  .taste-skill/measuring/tablet-page-02.jpg
+  mobile 390px    .taste-skill/measuring/mobile-fold.jpg
+                  .taste-skill/measuring/mobile-page-01.jpg
+                  .taste-skill/measuring/mobile-page-02.jpg
+
+report: .taste-skill/measuring/report.json
+RESULT: 15 FAIL, 7 WARN — not done.
