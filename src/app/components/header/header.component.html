@@ -1,32 +1,32 @@
 <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-gray-200 shadow-sm">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="flex flex-wrap items-center justify-between gap-4 py-3">
+    <div class="flex flex-nowrap items-center justify-between gap-2 lg:gap-3 py-3">
 
       <!-- Logo -->
       <a
         routerLink="/"
-        class="flex items-center gap-3 min-w-0 group"
+        class="flex items-center gap-2 lg:gap-3 min-w-0 group"
         title="Maska za klimu i maske za klimu - početna stranica"
         aria-label="Početna stranica Maske za klimu"
       >
         <img
           src="assets/logo.webp"
           alt="Maske za klimu - dekorativne i zaštitne maske za spoljne jedinice"
-          class="h-14 sm:h-16 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.03]"
+          class="h-12 sm:h-16 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.03]"
         />
 
         <div class="leading-tight min-w-0">
-          <span class="block text-sm sm:text-base font-semibold tracking-wide text-gray-900">
+          <span class="block whitespace-nowrap text-xs sm:text-base font-semibold tracking-wide text-gray-900">
             DEKORATIVNE MASKE
           </span>
-          <span class="block text-sm sm:text-base font-semibold tracking-wide text-gray-700">
+          <span class="block whitespace-nowrap text-xs sm:text-base font-semibold tracking-wide text-gray-700">
             ZA KLIMU
           </span>
         </div>
       </a>
 
       <!-- Primary navigation -->
-      <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-gray-700" aria-label="Glavna navigacija">
+      <nav class="hidden lg:flex shrink-0 items-center gap-3 xl:gap-6 whitespace-nowrap text-sm font-medium text-gray-700" aria-label="Glavna navigacija">
         <a routerLink="/" class="hover:text-gray-900 transition" title="Početna - maske za klimu">
           Maske za klimu
         </a>
@@ -46,10 +46,12 @@
         <a routerLink="/info" class="hover:text-gray-900 transition" title="Informacije o maskama za klimu">
           Info
         </a>
+        <a routerLink="/novosti" class="hover:text-gray-900 transition" title="Blog i saveti o maskama za klimu">Blog</a>
       </nav>
 
       <!-- Right side -->
-      <div class="flex items-center gap-3 sm:gap-5">
+      <div class="flex shrink-0 items-center gap-1 sm:gap-3 xl:gap-5">
+        <a routerLink="/novosti" class="lg:hidden text-sm font-semibold text-gray-700 hover:text-gray-900">Blog</a>
 
         <!-- Call -->
         <a
@@ -65,7 +67,7 @@
         <!-- Quick gallery button -->
         <a
           routerLink="/galerija"
-          class="hidden md:inline-flex items-center gap-2 px-4 py-2 rounded-full border border-gray-300 bg-white text-gray-900 text-sm font-semibold hover:bg-gray-50 transition"
+          class="hidden md:inline-flex lg:hidden items-center gap-2 px-4 py-2 rounded-full border border-gray-300 bg-white text-gray-900 text-sm font-semibold hover:bg-gray-50 transition"
           title="Pogledajte naše radove"
           aria-label="Pogledajte naše radove"
         >
@@ -94,7 +96,7 @@
           rel="noopener"
           title="Facebook stranica Maske za klimu"
           aria-label="Facebook"
-          class="hidden sm:inline-flex items-center justify-center w-10 h-10 rounded-full hover:bg-gray-100 transition"
+          class="hidden sm:inline-flex lg:hidden xl:inline-flex items-center justify-center w-10 h-10 rounded-full hover:bg-gray-100 transition"
         >
           <mat-icon svgIcon="facebook" class="text-gray-700"></mat-icon>
         </a>
@@ -105,7 +107,7 @@
           rel="noopener"
           title="Instagram stranica Maske za klimu"
           aria-label="Instagram"
-          class="hidden sm:inline-flex items-center justify-center w-10 h-10 rounded-full hover:bg-gray-100 transition"
+          class="hidden sm:inline-flex lg:hidden xl:inline-flex items-center justify-center w-10 h-10 rounded-full hover:bg-gray-100 transition"
         >
           <mat-icon svgIcon="instagram" class="text-gray-700"></mat-icon>
         </a>

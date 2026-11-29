@@ -27,7 +27,7 @@ export class NovostiComponent implements OnInit {
 
   ngOnInit(): void {
     this.seo.updateSeo({
-      title: 'Novosti i saveti o maskama za klimu | maskezaklimu.rs',
+      title: 'Blog i saveti o maskama za klimu | maskezaklimu.rs',
       description: 'Saveti, vodiči i novosti o dekorativnim i zaštitnim maskama za spoljne jedinice klima uređaja – kada ih postaviti, održavanje i zakonske izmene.',
       url: 'https://maskezaklimu.rs/novosti',
       image: 'https://maskezaklimu.rs/assets/maska-za-klimu-sitni-listovi.webp'
@@ -38,7 +38,7 @@ export class NovostiComponent implements OnInit {
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Maske za klimu', item: 'https://maskezaklimu.rs/' },
-        { '@type': 'ListItem', position: 2, name: 'Novosti', item: 'https://maskezaklimu.rs/novosti' }
+        { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://maskezaklimu.rs/novosti' }
       ]
     });
   }

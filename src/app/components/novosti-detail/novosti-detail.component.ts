@@ -117,7 +117,7 @@ export class NovostiDetailComponent implements OnInit, OnDestroy {
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Maske za klimu', item: `${this.SITE}/` },
-        { '@type': 'ListItem', position: 2, name: 'Novosti', item: `${this.SITE}/novosti` },
+        { '@type': 'ListItem', position: 2, name: 'Blog', item: `${this.SITE}/novosti` },
         { '@type': 'ListItem', position: 3, name: post.naslov, item: url }
       ]
     });

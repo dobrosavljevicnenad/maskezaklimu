@@ -1,5 +1,38 @@
 [
   {
+    "slug": "kako-odabrati-masku-za-terasu",
+    "naslov": "Mala promena, urednija terasa: kako odabrati masku za klimu",
+    "opis": "Kako da spoljnu jedinicu uklopite u terasu ili fasadu? Nekoliko praktičnih ideja za izbor šare, boje i dimenzija maske.",
+    "datum": "2026-11-27",
+    "datumIzmene": "2026-11-27",
+    "slika": "assets/maska-za-klimu-lekino-brdo-instalacija.webp",
+    "slikaAlt": "Dekorativna metalna maska za spoljnu jedinicu klime na fasadi kuće",
+    "slikaWidth": 1200,
+    "slikaHeight": 1600,
+    "sadrzaj": [
+      "Zamislite terasu na kojoj ste konačno pronašli mesto za omiljenu stolicu i nekoliko saksija. Sve je spremno za jutarnju kafu, ali pogled se i dalje zaustavlja na spoljnoj jedinici klime. Ona ima važan posao, ali ne mora da bude glavni detalj u prostoru.",
+      "Dobro odabrana maska može da poveže uređaj sa ostatkom terase ili fasade. Umesto da pokušavate da ga potpuno sakrijete iza pune kutije, razmišljajte o maski kao o detalju koji ublažava njegov izgled i ostavlja prostor za rad i održavanje.",
+      "<strong>Počnite od prostora.</strong> Pogledajte boju fasade, ograde i stolarije. Maska u sličnoj boji može da se nenametljivo uklopi, dok tamnija nijansa uz tamnu ogradu može da izgleda kao njen prirodan nastavak. Ako volite zelenilo, šara sa listovima može lepo da se nadoveže na biljke; jednostavne geometrijske linije dobro pristaju mirnijem, savremenom prostoru.",
+      "<strong>Izmerite pre izbora.</strong> Širina, visina i dubina spoljne jedinice su početak, ali pogledajte i gde se nalaze cevi, nosači i zidovi oko nje. Maski je potreban prostor oko uređaja. Na stranici <a href=\"/info\">Info</a> pronaći ćete više informacija, a za neuobičajeno postavljenu jedinicu možete nas pitati za <a href=\"/maske-za-klimu-po-meri\">masku po meri</a>.",
+      "<strong>Ostavite klimi prostora da diše.</strong> Otvori na maski važni su zbog protoka vazduha, ali sama perforacija nije zamena za odgovarajuće razmake. Proverite uputstvo proizvođača klima uređaja i obezbedite pristup za servis i odvod kondenzata. Ako niste sigurni kako se maska uklapa u vaš prostor, pošaljite nam fotografiju i mere pre poručivanja.",
+      "Na kraju, prošetajte do mesta sa kog najčešće gledate terasu: iz dnevne sobe, sa stolice ili iz dvorišta. Upravo taj pogled pomoći će vam da izaberete šaru i boju koje ćete voleti i nakon što prođe sezona sređivanja. Za još ideja pogledajte <a href=\"/novosti/kako-sakriti-klimu-na-terasi-i-fasadi\">kako sakriti klimu na terasi i fasadi</a> ili našu <a href=\"/galerija\">galeriju postavljenih maski</a>."
+    ],
+    "faq": [
+      {
+        "pitanje": "Kako da izaberem boju maske?",
+        "odgovor": "Pogledajte boju fasade, ograde i stolarije. Slična nijansa može diskretno da uklopi masku, a tamnija može da se nadoveže na postojeće detalje."
+      },
+      {
+        "pitanje": "Šta treba izmeriti pre naručivanja?",
+        "odgovor": "Izmerite širinu, visinu i dubinu spoljne jedinice i obratite pažnju na cevi, nosače i okolne zidove. Proverite i potrebne razmake prema uputstvu proizvođača uređaja."
+      },
+      {
+        "pitanje": "Da li maska mora da se skida radi servisa?",
+        "odgovor": "Serviseru mora biti omogućen pristup uređaju. Pre postavljanja proverite kako će se maska skinuti ili otvoriti kada je potreban servis."
+      }
+    ]
+  },
+  {
     "slug": "maska-resetka-poklopac-ili-nadstresnica-za-klimu",
     "naslov": "Maska, rešetka, poklopac ili nadstrešnica za klimu – koja je razlika?",
     "opis": "Zaštitna rešetka, poklopac, nadstrešnica i dekorativna maska za spoljnu jedinicu klime – šta svaka od njih zapravo štiti, šta ne, i kako da izaberete pravo rešenje za svoju terasu ili fasadu.",
