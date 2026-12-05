@@ -1,55 +1,63 @@
-<main class="bg-[#f5f6f7] text-gray-900" *ngIf="post as p; else loading">
-
-  <!-- HERO -->
-  <section class="bg-white border-b border-gray-200 py-14">
-    <header class="max-w-3xl mx-auto px-6">
-      <nav class="text-sm text-gray-500 mb-4" aria-label="Breadcrumb">
-        <a routerLink="/" class="hover:underline">Maske za klimu</a>
-        <span class="mx-2">/</span>
-        <a routerLink="/novosti" class="hover:underline">Blog</a>
-      </nav>
-      <time class="text-xs uppercase tracking-widest text-gray-400 mb-3 block">{{ p.datum }}</time>
-      <h1 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4 tracking-tight leading-tight">
-        {{ p.naslov }}
-      </h1>
-      <p class="text-lg text-gray-700 leading-relaxed">{{ p.opis }}</p>
-    </header>
-  </section>
-
-  <div class="max-w-3xl mx-auto px-6 py-12 space-y-10">
-
-    <figure class="rounded-3xl overflow-hidden border border-gray-200 shadow-sm">
-      <img
-        [src]="p.slika"
-        [alt]="p.slikaAlt"
-        [width]="p.slikaWidth"
-        [height]="p.slikaHeight"
-        class="w-full h-auto object-cover"
-        loading="eager"
-      />
-    </figure>
-
-    <article class="bg-white rounded-3xl border border-gray-200 shadow-sm p-8 lg:p-10 space-y-5 text-gray-700 text-lg leading-relaxed">
-      <p *ngFor="let paragraf of p.sadrzaj" [innerHTML]="paragraf"></p>
-    </article>
-
-    <!-- FAQ -->
-    <div *ngIf="p.faq && p.faq.length > 0">
-      <div class="text-center mb-8">
-        <h2 class="text-3xl font-black tracking-tight text-gray-950">Česta pitanja</h2>
-      </div>
-      <div class="space-y-4">
-        <div *ngFor="let f of p.faq" class="bg-white border border-gray-200 rounded-[1.75rem] p-6 shadow-sm">
-          <h3 class="text-xl font-semibold text-gray-950 mb-2">{{ f.pitanje }}</h3>
-          <p class="text-gray-700 leading-relaxed">{{ f.odgovor }}</p>
+<main class="photo-essay" *ngIf="post as p; else loading">
+  <article class="essay-layout">
+    <header class="essay-cover">
+      <div class="cover-copy">
+        <div class="essay-meta">
+          <a routerLink="/novosti">← Blog</a>
+          <time [attr.datetime]="p.datum">{{ datumObjave }}</time>
         </div>
+        <h1>{{ p.naslov }}</h1>
+        <p>{{ p.opis }}</p>
       </div>
+      <figure>
+        <img [src]="p.slika" [alt]="p.slikaAlt" [width]="p.slikaWidth" [height]="p.slikaHeight" fetchpriority="high" />
+        <figcaption *ngIf="p.potpisSlike">{{ p.potpisSlike }}</figcaption>
+      </figure>
+    </header>
+
+    <div *ngIf="p.sadrzaj.length" class="guide-intro [&_a]:underline [&_a]:underline-offset-4">
+      <p *ngFor="let paragraf of p.sadrzaj" [innerHTML]="paragraf"></p>
     </div>
+
+    <section *ngFor="let deo of p.poglavlja" class="guide-chapter">
+      <header>
+        <h2>{{ deo.naslov }}</h2>
+        <img *ngIf="deo.fotografija as foto" [src]="foto.slika" [alt]="foto.alt"
+          [width]="foto.sirina" [height]="foto.visina" loading="lazy" />
+      </header>
+      <div class="chapter-copy [&_a]:underline [&_a]:underline-offset-4">
+        <p *ngFor="let paragraf of deo.pasusi" [innerHTML]="paragraf"></p>
+      </div>
+    </section>
+
+    <section *ngFor="let primer of p.primeri; odd as alternate" class="essay-scene" [class.reverse]="alternate">
+      <header>
+        <p class="scene-place">{{ primer.mesto }}</p>
+        <h2>{{ primer.naslov }}</h2>
+      </header>
+      <img [src]="primer.slika" [alt]="primer.alt" [width]="primer.sirina" [height]="primer.visina" loading="lazy" />
+      <div class="scene-copy">
+        <p>{{ primer.tekst }}</p>
+        <a [routerLink]="primer.link">{{ primer.linkTekst }} <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </article>
+
+  <div class="article-end space-y-10">
+    <section *ngIf="p.faq?.length" class="guide-faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Česta pitanja</h2>
+      <div>
+        <details *ngFor="let f of p.faq">
+          <summary>{{ f.pitanje }}</summary>
+          <p>{{ f.odgovor }}</p>
+        </details>
+      </div>
+    </section>
 
     <!-- Ostali tekstovi -->
     <section *ngIf="ostaleNovosti.length > 0" aria-labelledby="ostale-novosti-naslov">
       <h2 id="ostale-novosti-naslov" class="text-2xl font-black tracking-tight text-gray-950 mb-6">Pročitajte još</h2>
-      <div class="grid sm:grid-cols-2 gap-4">
+      <div class="related-list grid sm:grid-cols-2 gap-4">
         <a *ngFor="let n of ostaleNovosti" [routerLink]="['/novosti', n.slug]"
           class="bg-white border border-gray-200 rounded-[1.75rem] p-6 shadow-sm hover:shadow-md transition flex flex-col">
           <time class="text-xs uppercase tracking-widest text-gray-400 mb-2">{{ n.datum }}</time>

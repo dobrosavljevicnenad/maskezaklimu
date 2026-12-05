@@ -16,9 +16,26 @@ export interface Novost {
   datumIzmene?: string;
   slika: string;
   slikaAlt: string;
+  potpisSlike?: string;
   slikaWidth: number;
   slikaHeight: number;
   sadrzaj: string[];
+  poglavlja?: {
+    naslov: string;
+    pasusi: string[];
+    fotografija?: { slika: string; alt: string; sirina: number; visina: number };
+  }[];
+  primeri?: {
+    mesto: string;
+    naslov: string;
+    tekst: string;
+    slika: string;
+    alt: string;
+    sirina: number;
+    visina: number;
+    link: string;
+    linkTekst: string;
+  }[];
   faq?: NovostFaq[];
 }
 

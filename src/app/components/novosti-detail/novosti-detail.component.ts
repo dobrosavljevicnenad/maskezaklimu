@@ -15,6 +15,7 @@ import { SeoService } from '../../services/seo.service';
 export class NovostiDetailComponent implements OnInit, OnDestroy {
   post: Novost | null = null;
   ostaleNovosti: Novost[] = [];
+  datumObjave = '';
 
   private currentSlug = '';
   private sub?: Subscription;
@@ -58,6 +59,7 @@ export class NovostiDetailComponent implements OnInit, OnDestroy {
   }
 
   private applySeoAndSchema(post: Novost): void {
+    this.datumObjave = post.datum.split('-').reverse().join('.') + '.';
     this.ostaleNovosti = this.novostiService.novosti()
       .filter(n => n.slug !== post.slug)
       .sort((a, b) => b.datum.localeCompare(a.datum))
@@ -110,6 +112,8 @@ export class NovostiDetailComponent implements OnInit, OnDestroy {
           }
         }))
       });
+    } else {
+      this.seo.removeJsonLd('novost-faq-schema');
     }
 
     this.seo.setJsonLd('novost-breadcrumb-schema', {

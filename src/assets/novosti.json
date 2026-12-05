@@ -1,5 +1,52 @@
 [
   {
+    "slug": "kako-maska-za-klimu-izgleda-uzivo",
+    "naslov": "Kako maska za klimu izgleda uživo? Tri primera iz naše radionice",
+    "opis": "Na belom zidu u Crnoj Gori, uz staklo u Smederevu i na cigli u Zemunu. Pogledajte kako boja i šara maske izgledaju na tri različite fasade.",
+    "datum": "2026-12-05",
+    "slika": "assets/maska_za_klimu_pravougaonici_crna_gora_bocna.webp",
+    "slikaAlt": "Bele maske za klimu na kući sa kamenim prizemljem i balkonom u Crnoj Gori",
+    "potpisSlike": "Crna Gora · Pravougaonici na dnevnom svetlu",
+    "slikaWidth": 1200,
+    "slikaHeight": 1600,
+    "sadrzaj": [],
+    "primeri": [
+      {
+        "mesto": "Crna Gora",
+        "naslov": "Beli pravougaonici u sumrak",
+        "tekst": "Na dnevnoj fotografiji iznad prvo se uočava obloga od kamena na uglu kuće. Bele maske uz zid i balkonsku ogradu padaju u drugi plan. Na večernjem snimku pogled je bliži i odozdo, pa se mnogo jasnije vide kratki vodoravni prorezi modela Pravougaonici.",
+        "slika": "assets/maska_za_klimu_pravougaonici_crna_gora_nocna.webp",
+        "alt": "Dve bele maske sa pravougaonim otvorima iznad balkonskih vrata u sumrak",
+        "sirina": 1200,
+        "visina": 1600,
+        "link": "/proizvod/ukrasna-maska-za-klimu-kutija-za-klimu-geometrijski-dizajn-pravougaonici",
+        "linkTekst": "Dimenzije i cena modela Pravougaonici"
+      },
+      {
+        "mesto": "Smederevo",
+        "naslov": "Kvadratići uz staklenu fasadu",
+        "tekst": "Tik uz prozor postavljena je tamna maska sa nizovima malih kvadratnih otvora. Na fotografiji se vidi koliko maska izlazi iz ravni zida, a u staklu se nazire i njen odraz. Ako svojoj klimi prilazite sa strane, baš taj pogled vredi uporediti sa fotografijom modela spreda.",
+        "slika": "assets/maska_za_klimu_smederevo_instalacija.webp",
+        "alt": "Bočni pogled na tamnu masku sa kvadratnim otvorima pored prozora u Smederevu",
+        "sirina": 1242,
+        "visina": 2208,
+        "link": "/proizvod/maska-za-spoljnu-jedinicu-klime-kutija-zastita-dizajn-kvadratici",
+        "linkTekst": "Dimenzije i cena modela Kvadratići"
+      },
+      {
+        "mesto": "Zemun",
+        "naslov": "Pogled sa ulice na fasadu od cigle",
+        "tekst": "Na dva sprata već se vide tamne maske, dok je niže još otkrivena bela spoljna jedinica. Na istoj fotografiji možete da uporedite oba izgleda. Sa ulice se prvo primeti kako maske prate boju metalnih ograda na balkonima. Pojedinačni otvori u šari vide se tek izbliza.",
+        "slika": "assets/maska_za_klimu_instalacija_zemun.webp",
+        "alt": "Montaža u Zemunu sa dve tamne maske iznad bele spoljne jedinice na zgradi od cigle",
+        "sirina": 960,
+        "visina": 1280,
+        "link": "/maske-za-klime-cena",
+        "linkTekst": "Uporedite modele, veličine i cene maski"
+      }
+    ]
+  },
+  {
     "slug": "kako-odabrati-masku-za-terasu",
     "naslov": "Mala promena, urednija terasa: kako odabrati masku za klimu",
     "opis": "Kako da spoljnu jedinicu uklopite u terasu ili fasadu? Nekoliko praktičnih ideja za izbor šare, boje i dimenzija maske.",
@@ -11,11 +58,34 @@
     "slikaHeight": 1600,
     "sadrzaj": [
       "Zamislite terasu na kojoj ste konačno pronašli mesto za omiljenu stolicu i nekoliko saksija. Sve je spremno za jutarnju kafu, ali pogled se i dalje zaustavlja na spoljnoj jedinici klime. Ona ima važan posao, ali ne mora da bude glavni detalj u prostoru.",
-      "Dobro odabrana maska može da poveže uređaj sa ostatkom terase ili fasade. Umesto da pokušavate da ga potpuno sakrijete iza pune kutije, razmišljajte o maski kao o detalju koji ublažava njegov izgled i ostavlja prostor za rad i održavanje.",
-      "<strong>Počnite od prostora.</strong> Pogledajte boju fasade, ograde i stolarije. Maska u sličnoj boji može da se nenametljivo uklopi, dok tamnija nijansa uz tamnu ogradu može da izgleda kao njen prirodan nastavak. Ako volite zelenilo, šara sa listovima može lepo da se nadoveže na biljke; jednostavne geometrijske linije dobro pristaju mirnijem, savremenom prostoru.",
-      "<strong>Izmerite pre izbora.</strong> Širina, visina i dubina spoljne jedinice su početak, ali pogledajte i gde se nalaze cevi, nosači i zidovi oko nje. Maski je potreban prostor oko uređaja. Na stranici <a href=\"/info\">Info</a> pronaći ćete više informacija, a za neuobičajeno postavljenu jedinicu možete nas pitati za <a href=\"/maske-za-klimu-po-meri\">masku po meri</a>.",
-      "<strong>Ostavite klimi prostora da diše.</strong> Otvori na maski važni su zbog protoka vazduha, ali sama perforacija nije zamena za odgovarajuće razmake. Proverite uputstvo proizvođača klima uređaja i obezbedite pristup za servis i odvod kondenzata. Ako niste sigurni kako se maska uklapa u vaš prostor, pošaljite nam fotografiju i mere pre poručivanja.",
-      "Na kraju, prošetajte do mesta sa kog najčešće gledate terasu: iz dnevne sobe, sa stolice ili iz dvorišta. Upravo taj pogled pomoći će vam da izaberete šaru i boju koje ćete voleti i nakon što prođe sezona sređivanja. Za još ideja pogledajte <a href=\"/novosti/kako-sakriti-klimu-na-terasi-i-fasadi\">kako sakriti klimu na terasi i fasadi</a> ili našu <a href=\"/galerija\">galeriju postavljenih maski</a>."
+      "Dobro odabrana maska može da poveže uređaj sa ostatkom terase ili fasade. Umesto da pokušavate da ga potpuno sakrijete iza pune kutije, razmišljajte o maski kao o detalju koji ublažava njegov izgled i ostavlja prostor za rad i održavanje."
+    ],
+    "poglavlja": [
+      {
+        "naslov": "Počnite od prostora",
+        "pasusi": [
+          "Pogledajte boju fasade, ograde i stolarije. Maska u sličnoj boji može da se nenametljivo uklopi, dok tamnija nijansa uz tamnu ogradu može da izgleda kao njen prirodan nastavak. Ako volite zelenilo, šara sa listovima može lepo da se nadoveže na biljke; jednostavne geometrijske linije dobro pristaju mirnijem, savremenom prostoru."
+        ],
+        "fotografija": {
+          "slika": "assets/maska_za_klimu_krupni_listovi.webp",
+          "alt": "Bela maska sa motivom listova uz drvenu oblogu terase",
+          "sirina": 650,
+          "visina": 433
+        }
+      },
+      {
+        "naslov": "Izmerite pre izbora",
+        "pasusi": [
+          "Širina, visina i dubina spoljne jedinice su početak, ali pogledajte i gde se nalaze cevi, nosači i zidovi oko nje. Maski je potreban prostor oko uređaja. Na stranici <a href=\"/info\">Info</a> pronaći ćete više informacija, a za neuobičajeno postavljenu jedinicu možete nas pitati za <a href=\"/maske-za-klimu-po-meri\">masku po meri</a>."
+        ]
+      },
+      {
+        "naslov": "Ostavite klimi prostora da diše",
+        "pasusi": [
+          "Otvori na maski važni su zbog protoka vazduha, ali sama perforacija nije zamena za odgovarajuće razmake. Proverite uputstvo proizvođača klima uređaja i obezbedite pristup za servis i odvod kondenzata. Ako niste sigurni kako se maska uklapa u vaš prostor, pošaljite nam fotografiju i mere pre poručivanja.",
+          "Na kraju, prošetajte do mesta sa kog najčešće gledate terasu: iz dnevne sobe, sa stolice ili iz dvorišta. Upravo taj pogled pomoći će vam da izaberete šaru i boju koje ćete voleti i nakon što prođe sezona sređivanja. Za još ideja pogledajte <a href=\"/novosti/kako-sakriti-klimu-na-terasi-i-fasadi\">kako sakriti klimu na terasi i fasadi</a> ili našu <a href=\"/galerija\">galeriju postavljenih maski</a>."
+        ]
+      }
     ],
     "faq": [
       {
@@ -43,13 +113,46 @@
     "slikaWidth": 1200,
     "slikaHeight": 1600,
     "sadrzaj": [
-      "Kada se traži zaštita za spoljnu jedinicu klime, pod istim pojmom se kriju potpuno različiti proizvodi: <strong>zaštitna rešetka za klimu</strong>, <strong>poklopac za spoljnu jedinicu</strong>, <strong>nadstrešnica za klimu</strong> i <strong>dekorativna maska</strong>. Na prvi pogled rešavaju isti problem, ali se razlikuju po tome šta štite, kako utiču na rad uređaja i kako izgledaju na fasadi. Evo kratkog pregleda da biste znali šta zapravo kupujete.",
-      "<strong>Zaštitna rešetka za klimu.</strong> Najčešće je to ravna metalna mreža ili rešetka koja se postavlja samo ispred jedinice. Namena joj je mehanička zaštita – od udaraca, lopte, ptica ili krađe na pristupačnim mestima kao što su prizemlja i lokali. Otvorena je skoro u potpunosti, pa ne smeta protoku vazduha, ali jedinicu ne sakriva: ona je i dalje jasno vidljiva, samo „iza rešetaka”. Gornja strana ostaje otvorena za kišu, sneg i led.",
-      "<strong>Poklopac za spoljnu jedinicu klime.</strong> Pod ovim nazivom se prodaju dve vrlo različite stvari. Prva su platnene ili PVC navlake koje se navlače preko cele jedinice – one su namenjene <strong>isključivo</strong> za period kada klima uopšte ne radi, jer potpuno zatvaraju izmenjivač. Ako planirate da klimom grejete tokom zime, takva navlaka mora da se skine, inače uređaj ne može da diše. Druga varijanta je čvrst metalni poklopac samo za gornju stranu, koji štiti od kiše, snega i leda sa krova i može da ostane cele godine.",
-      "<strong>Nadstrešnica za klimu.</strong> To je krović iznad jedinice, najčešće od lima ili polikarbonata, pričvršćen za zid. Štiti od padavina, leda koji pada sa oluka i direktnog sunca, ali sa strane i spreda ne radi ništa – jedinica je vidljiva isto kao i pre. Dobra je kada je glavni problem led ili voda koja kaplje odozgo, a izgled nije bitan.",
-      "<strong>Dekorativna maska za klimu.</strong> Maska objedinjuje sve navedeno u jedan proizvod: ima čvrst gornji deo koji radi kao nadstrešnica, bočne stranice i prednju stranu sa CNC sečenom šarom koja radi kao rešetka. Razlika je u tome što jedinica vizuelno nestaje, a perforacije ostavljaju dovoljno otvorenog prostora za vazduh, pa maska ostaje na mestu i leti i zimi. Koliko otvorenosti je dovoljno detaljno smo objasnili u tekstu <a href=\"/novosti/da-li-maska-za-klimu-smanjuje-efikasnost-klime\" class=\"text-gray-900 font-semibold hover:underline\">da li maska za klimu smanjuje efikasnost</a>.",
-      "<strong>Kako da izaberete.</strong> Ako vam treba samo zaštita od udaraca ili krađe, a izgled nije bitan – rešetka je dovoljna. Ako vam je problem isključivo led i kiša odozgo – nadstrešnica ili metalni poklopac. Platnene navlake imaju smisla samo za klimu koja zimi ne radi uopšte. A ako želite da jedinica bude zaštićena sa svih strana i da se pritom uklopi u terasu, balkon ili fasadu – <a href=\"/maska-za-klimu-spolja\" class=\"text-gray-900 font-semibold hover:underline\">maska za klimu spolja</a> je jedino rešenje od navedenih koje radi oba posla odjednom. Za ideje kako jedinicu dodatno skloniti iz vidnog polja pogledajte i vodič <a href=\"/novosti/kako-sakriti-klimu-na-terasi-i-fasadi\" class=\"text-gray-900 font-semibold hover:underline\">kako sakriti klimu na terasi i fasadi</a>.",
-      "Naše maske su od plastificiranog lima debljine 1,5 mm, pa ne rđaju i ne menjaju boju na suncu. Standardne veličine su S (900×650×440 mm) i M (900×650×550 mm), obe po 13.480 RSD – koju da izaberete zavisi od snage uređaja, što smo pregledno prikazali u tabeli za <a href=\"/maska-za-klimu-12-18-24\" class=\"text-gray-900 font-semibold hover:underline\">klima uređaje jačine 12, 18 i 24</a>. Za nestandardne jedinice ili jedinice u uglu i niši radimo <a href=\"/maske-za-klimu-po-meri\" class=\"text-gray-900 font-semibold hover:underline\">maske za klimu po meri</a>."
+      "Kada se traži zaštita za spoljnu jedinicu klime, pod istim pojmom se kriju potpuno različiti proizvodi: <strong>zaštitna rešetka za klimu</strong>, <strong>poklopac za spoljnu jedinicu</strong>, <strong>nadstrešnica za klimu</strong> i <strong>dekorativna maska</strong>. Na prvi pogled rešavaju isti problem, ali se razlikuju po tome šta štite, kako utiču na rad uređaja i kako izgledaju na fasadi. Evo kratkog pregleda da biste znali šta zapravo kupujete."
+    ],
+    "poglavlja": [
+      {
+        "naslov": "Zaštitna rešetka za klimu",
+        "pasusi": [
+          "Najčešće je to ravna metalna mreža ili rešetka koja se postavlja samo ispred jedinice. Namena joj je mehanička zaštita – od udaraca, lopte, ptica ili krađe na pristupačnim mestima kao što su prizemlja i lokali. Otvorena je skoro u potpunosti, pa ne smeta protoku vazduha, ali jedinicu ne sakriva: ona je i dalje jasno vidljiva, samo „iza rešetaka”. Gornja strana ostaje otvorena za kišu, sneg i led."
+        ]
+      },
+      {
+        "naslov": "Poklopac za spoljnu jedinicu klime",
+        "pasusi": [
+          "Pod ovim nazivom se prodaju dve vrlo različite stvari. Prva su platnene ili PVC navlake koje se navlače preko cele jedinice – one su namenjene <strong>isključivo</strong> za period kada klima uopšte ne radi, jer potpuno zatvaraju izmenjivač. Ako planirate da klimom grejete tokom zime, takva navlaka mora da se skine, inače uređaj ne može da diše. Druga varijanta je čvrst metalni poklopac samo za gornju stranu, koji štiti od kiše, snega i leda sa krova i može da ostane cele godine."
+        ]
+      },
+      {
+        "naslov": "Nadstrešnica za klimu",
+        "pasusi": [
+          "To je krović iznad jedinice, najčešće od lima ili polikarbonata, pričvršćen za zid. Štiti od padavina, leda koji pada sa oluka i direktnog sunca, ali sa strane i spreda ne radi ništa – jedinica je vidljiva isto kao i pre. Dobra je kada je glavni problem led ili voda koja kaplje odozgo, a izgled nije bitan."
+        ]
+      },
+      {
+        "naslov": "Dekorativna maska za klimu",
+        "pasusi": [
+          "Maska objedinjuje sve navedeno u jedan proizvod: ima čvrst gornji deo koji radi kao nadstrešnica, bočne stranice i prednju stranu sa CNC sečenom šarom koja radi kao rešetka. Razlika je u tome što jedinica vizuelno nestaje, a perforacije ostavljaju dovoljno otvorenog prostora za vazduh, pa maska ostaje na mestu i leti i zimi. Koliko otvorenosti je dovoljno detaljno smo objasnili u tekstu <a href=\"/novosti/da-li-maska-za-klimu-smanjuje-efikasnost-klime\" class=\"text-gray-900 font-semibold hover:underline\">da li maska za klimu smanjuje efikasnost</a>."
+        ],
+        "fotografija": {
+          "slika": "assets/dekorativna_maska_za_klimu_pravougaonici.webp",
+          "alt": "Prednja i bočna stranica maske sa vodoravnim pravougaonim prorezima",
+          "sirina": 559,
+          "visina": 417
+        }
+      },
+      {
+        "naslov": "Kako da izaberete",
+        "pasusi": [
+          "Ako vam treba samo zaštita od udaraca ili krađe, a izgled nije bitan – rešetka je dovoljna. Ako vam je problem isključivo led i kiša odozgo – nadstrešnica ili metalni poklopac. Platnene navlake imaju smisla samo za klimu koja zimi ne radi uopšte. A ako želite da jedinica bude zaštićena sa svih strana i da se pritom uklopi u terasu, balkon ili fasadu – <a href=\"/maska-za-klimu-spolja\" class=\"text-gray-900 font-semibold hover:underline\">maska za klimu spolja</a> je jedino rešenje od navedenih koje radi oba posla odjednom. Za ideje kako jedinicu dodatno skloniti iz vidnog polja pogledajte i vodič <a href=\"/novosti/kako-sakriti-klimu-na-terasi-i-fasadi\" class=\"text-gray-900 font-semibold hover:underline\">kako sakriti klimu na terasi i fasadi</a>.",
+          "Naše maske su od plastificiranog lima debljine 1,5 mm, pa ne rđaju i ne menjaju boju na suncu. Standardne veličine su S (900×650×440 mm) i M (900×650×550 mm), obe po 13.480 RSD – koju da izaberete zavisi od snage uređaja, što smo pregledno prikazali u tabeli za <a href=\"/maska-za-klimu-12-18-24\" class=\"text-gray-900 font-semibold hover:underline\">klima uređaje jačine 12, 18 i 24</a>. Za nestandardne jedinice ili jedinice u uglu i niši radimo <a href=\"/maske-za-klimu-po-meri\" class=\"text-gray-900 font-semibold hover:underline\">maske za klimu po meri</a>."
+        ]
+      }
     ],
     "faq": [
       {
@@ -81,14 +184,52 @@
     "slikaWidth": 1200,
     "slikaHeight": 1600,
     "sadrzaj": [
-      "Spoljna jedinica klime je najčešće ono što prvo upada u oči na novoj terasi, uređenom balkonu ili sveže okrečenoj fasadi. Zato je „<strong>kako sakriti klimu</strong>” jedno od najčešćih pitanja koje dobijamo. Dobra vest je da rešenja ima više – loša je što neka od njih, ako se urade pogrešno, ozbiljno ometaju rad uređaja. U nastavku je pet opcija, od najjednostavnije do najtrajnije.",
-      "<strong>1. Premeštanje jedinice na manje vidljivo mesto.</strong> Ako se klima tek ugrađuje, najbolji trenutak da se sakrije je pre bušenja zida – na dvorišnu stranu, krov ili ispod ograde terase. Kod postojeće klime premeštanje znači novu instalaciju, produžene cevi i dolazak servisera, pa je to obično i najskuplja opcija. Ovo je i rešenje koje se najčešće pominje uz <a href=\"/zakon-o-klimama-na-fasadi\" class=\"text-gray-900 font-semibold hover:underline\">izmene Zakona o planiranju i izgradnji</a> za ulične fasade.",
-      "<strong>2. Spuštanje jedinice ispod linije pogleda.</strong> Na terasi i balkonu jedinica se često može spustiti na pod (na gumene podmetače) umesto da visi na zidu u visini očiju. Tada je zaklanja ograda, a pristup za servis je lakši. Pazite samo da ispred jedinice ostane slobodan prostor za izbacivanje vazduha i da kondenz ima kuda da otiče.",
-      "<strong>3. Biljke i žardinjere.</strong> Visoke saksije ili zelenilo ispred jedinice deluju prirodno, ali traže razmak – lišće i cveće koje se uvlači u rešetke smanjuju protok vazduha, a opalo lišće zapušava lamele. Ovo je dobro kao dopuna, ali retko kao jedino rešenje, jer se biljke menjaju sa sezonom.",
-      "<strong>4. Drvene ili WPC obloge i improvizovane kutije.</strong> Popularne su na terasama, ali su i najčešći uzrok problema. Pune stranice, gusti letvice ili kutija zatvorena sa svih strana zadržavaju topao vazduh oko jedinice – ona onda usisava sopstveni izduvni vazduh, radi duže i troši više struje. Drvo pored toga na kiši i suncu menja oblik i traži redovno održavanje.",
-      "<strong>5. Dekorativna metalna maska.</strong> Ovo je rešenje koje pravimo i zato ga opisujemo najdetaljnije. <a href=\"/maska-za-klimu-spolja\" class=\"text-gray-900 font-semibold hover:underline\">Maska za klimu spolja</a> od plastificiranog lima 1,5 mm postavlja se preko postojeće jedinice, bez premeštanja i bez servisera. CNC sečena šara pokriva celu površinu, pa jedinica vizuelno nestaje, a perforacije ostavljaju dovoljno otvorenog prostora za vazduh – detaljno smo to objasnili u tekstu <a href=\"/novosti/da-li-maska-za-klimu-smanjuje-efikasnost-klime\" class=\"text-gray-900 font-semibold hover:underline\">da li maska za klimu smanjuje efikasnost</a>. Maska istovremeno štiti jedinicu od kiše, snega, sunca i ptica.",
-      "Koju god opciju da izaberete, tri pravila važe uvek: ispred strane sa koje jedinica izbacuje vazduh mora ostati slobodan prostor, servis mora moći da priđe jedinici bez rasklapanja pola terase, a kondenz mora nesmetano da otiče. Rešenje koje krši bilo koje od ova tri pravila pre ili kasnije košta više nego što je uštedelo.",
-      "Za klasične spoljne jedinice imamo dve standardne veličine maske – S (900×650×440 mm) i M (900×650×550 mm), po istoj ceni od 13.480 RSD. Koja odgovara vašem uređaju zavisi pre svega od njegove snage – pogledajte tabelu za <a href=\"/maska-za-klimu-12-18-24\" class=\"text-gray-900 font-semibold hover:underline\">klima uređaje jačine 12, 18 i 24</a>. Za jedinice nestandardnih dimenzija ili mesta gde jedinica stoji u uglu ili u niši radimo i <a href=\"/maske-za-klimu-po-meri\" class=\"text-gray-900 font-semibold hover:underline\">maske za klimu po meri</a>, a ako vam je bitniji izgled kutije sa svih strana, pogledajte i <a href=\"/ukrasna-kutija-za-klimu\" class=\"text-gray-900 font-semibold hover:underline\">ukrasnu kutiju za klimu</a>."
+      "Spoljna jedinica klime je najčešće ono što prvo upada u oči na novoj terasi, uređenom balkonu ili sveže okrečenoj fasadi. Zato je „<strong>kako sakriti klimu</strong>” jedno od najčešćih pitanja koje dobijamo. Dobra vest je da rešenja ima više – loša je što neka od njih, ako se urade pogrešno, ozbiljno ometaju rad uređaja. U nastavku je pet opcija, od najjednostavnije do najtrajnije."
+    ],
+    "poglavlja": [
+      {
+        "naslov": "1. Premeštanje jedinice na manje vidljivo mesto",
+        "pasusi": [
+          "Ako se klima tek ugrađuje, najbolji trenutak da se sakrije je pre bušenja zida – na dvorišnu stranu, krov ili ispod ograde terase. Kod postojeće klime premeštanje znači novu instalaciju, produžene cevi i dolazak servisera, pa je to obično i najskuplja opcija. Ovo je i rešenje koje se najčešće pominje uz <a href=\"/zakon-o-klimama-na-fasadi\" class=\"text-gray-900 font-semibold hover:underline\">izmene Zakona o planiranju i izgradnji</a> za ulične fasade."
+        ]
+      },
+      {
+        "naslov": "2. Spuštanje jedinice ispod linije pogleda",
+        "pasusi": [
+          "Na terasi i balkonu jedinica se često može spustiti na pod (na gumene podmetače) umesto da visi na zidu u visini očiju. Tada je zaklanja ograda, a pristup za servis je lakši. Pazite samo da ispred jedinice ostane slobodan prostor za izbacivanje vazduha i da kondenz ima kuda da otiče."
+        ]
+      },
+      {
+        "naslov": "3. Biljke i žardinjere",
+        "pasusi": [
+          "Visoke saksije ili zelenilo ispred jedinice deluju prirodno, ali traže razmak – lišće i cveće koje se uvlači u rešetke smanjuju protok vazduha, a opalo lišće zapušava lamele. Ovo je dobro kao dopuna, ali retko kao jedino rešenje, jer se biljke menjaju sa sezonom."
+        ]
+      },
+      {
+        "naslov": "4. Drvene ili WPC obloge i improvizovane kutije",
+        "pasusi": [
+          "Popularne su na terasama, ali su i najčešći uzrok problema. Pune stranice, gusti letvice ili kutija zatvorena sa svih strana zadržavaju topao vazduh oko jedinice – ona onda usisava sopstveni izduvni vazduh, radi duže i troši više struje. Drvo pored toga na kiši i suncu menja oblik i traži redovno održavanje."
+        ]
+      },
+      {
+        "naslov": "5. Dekorativna metalna maska",
+        "pasusi": [
+          "Ovo je rešenje koje pravimo i zato ga opisujemo najdetaljnije. <a href=\"/maska-za-klimu-spolja\" class=\"text-gray-900 font-semibold hover:underline\">Maska za klimu spolja</a> od plastificiranog lima 1,5 mm postavlja se preko postojeće jedinice, bez premeštanja i bez servisera. CNC sečena šara pokriva celu površinu, pa jedinica vizuelno nestaje, a perforacije ostavljaju dovoljno otvorenog prostora za vazduh – detaljno smo to objasnili u tekstu <a href=\"/novosti/da-li-maska-za-klimu-smanjuje-efikasnost-klime\" class=\"text-gray-900 font-semibold hover:underline\">da li maska za klimu smanjuje efikasnost</a>. Maska istovremeno štiti jedinicu od kiše, snega, sunca i ptica."
+        ],
+        "fotografija": {
+          "slika": "assets/maska_za_klimu_pravougaonici_crna_gora_drvo.webp",
+          "alt": "Bele metalne maske na spratu kuće u Crnoj Gori",
+          "sirina": 1200,
+          "visina": 1600
+        }
+      },
+      {
+        "naslov": "Prostor za vazduh i servis",
+        "pasusi": [
+          "Koju god opciju da izaberete, tri pravila važe uvek: ispred strane sa koje jedinica izbacuje vazduh mora ostati slobodan prostor, servis mora moći da priđe jedinici bez rasklapanja pola terase, a kondenz mora nesmetano da otiče. Rešenje koje krši bilo koje od ova tri pravila pre ili kasnije košta više nego što je uštedelo.",
+          "Za klasične spoljne jedinice imamo dve standardne veličine maske – S (900×650×440 mm) i M (900×650×550 mm), po istoj ceni od 13.480 RSD. Koja odgovara vašem uređaju zavisi pre svega od njegove snage – pogledajte tabelu za <a href=\"/maska-za-klimu-12-18-24\" class=\"text-gray-900 font-semibold hover:underline\">klima uređaje jačine 12, 18 i 24</a>. Za jedinice nestandardnih dimenzija ili mesta gde jedinica stoji u uglu ili u niši radimo i <a href=\"/maske-za-klimu-po-meri\" class=\"text-gray-900 font-semibold hover:underline\">maske za klimu po meri</a>, a ako vam je bitniji izgled kutije sa svih strana, pogledajte i <a href=\"/ukrasna-kutija-za-klimu\" class=\"text-gray-900 font-semibold hover:underline\">ukrasnu kutiju za klimu</a>."
+        ]
+      }
     ],
     "faq": [
       {
@@ -120,12 +261,40 @@
     "slikaWidth": 650,
     "slikaHeight": 433,
     "sadrzaj": [
-      "Sezona hlađenja je iza nas, a to jesenje zatišje je zapravo najbolji trenutak da razmislite o <strong>maski za klimu</strong>. Spoljna jedinica koja je celo leto radila puni pogon sada miruje – idealna prilika da se zaštiti pre nego što stignu prve kiše, vlaga i, kasnije, sneg.",
-      "Tokom zime spoljna jedinica je izložena snegu, ledu, opalom lišću i granama sa obližnjeg drveća, kao i izmetu ptica koje često traže toplo mesto blizu kućišta. Sve to ubrzava koroziju i može da začepi rešetke, što dugoročno opterećuje kompresor. <strong>Maska za klimu</strong> od plastificiranog lima 1,5 mm deluje kao stalna barijera – jedinica ostaje zaštićena bez obzira na vremenske uslove.",
-      "Česta nedoumica je da li maska smeta radu klime tokom grejanja. Ne smeta – naše maske se izrađuju sa perforacijama i rasporedom otvora koji obezbeđuju neometan protok vazduha, tako da uređaj normalno radi i u režimu grejanja i u režimu hlađenja. Jedina razlika je što jedinica sada radi zaštićena od direktnog uticaja snega i leda. Detaljnije o tome kako perforacije i pravilna ugradnja čuvaju efikasnost pročitajte u tekstu <a href=\"/novosti/da-li-maska-za-klimu-smanjuje-efikasnost-klime\" class=\"text-gray-900 font-semibold hover:underline\">da li maska za klimu smanjuje efikasnost rada klime</a>.",
-      "Postavljanje maske van sezone ima i praktičnu prednost – nema gužve. U proleće, kada temperature skoče, poručuje se najviše maski i rokovi izrade se produžavaju. Ako naručite sada, rok izrade standardnog modela je 5–7 radnih dana, a dostava kurirskom službom širom Srbije traje dodatnih 1–2 dana.",
-      "Ako živite u zgradi ili kući gde je spoljna jedinica vidljiva sa ulične fasade, vredi pogledati i naš tekst o <a href=\"/zakon-o-klimama-na-fasadi\" class=\"text-gray-900 font-semibold hover:underline\">izmenama Zakona o planiranju i izgradnji</a> – rokovi za usklađivanje fasada i dalje traju, a jesen je dobro vreme da se to reši pre zimskih meseci.",
-      "Pre poručivanja izmerite tačne dimenzije vaše spoljne jedinice – pogledajte tabelu preporučenih mera za <a href=\"/maska-za-klimu-12-18-24\" class=\"text-gray-900 font-semibold hover:underline\">klima uređaje jačine 12, 18 i 24</a> ili nam pošaljite mere direktno za izradu <a href=\"/maske-za-klimu-po-meri\" class=\"text-gray-900 font-semibold hover:underline\">maske po meri</a>."
+      "Sezona hlađenja je iza nas, a to jesenje zatišje je zapravo najbolji trenutak da razmislite o <strong>maski za klimu</strong>. Spoljna jedinica koja je celo leto radila puni pogon sada miruje – idealna prilika da se zaštiti pre nego što stignu prve kiše, vlaga i, kasnije, sneg."
+    ],
+    "poglavlja": [
+      {
+        "naslov": "Sneg, led i opalo lišće",
+        "pasusi": [
+          "Tokom zime spoljna jedinica je izložena snegu, ledu, opalom lišću i granama sa obližnjeg drveća, kao i izmetu ptica koje često traže toplo mesto blizu kućišta. Sve to ubrzava koroziju i može da začepi rešetke, što dugoročno opterećuje kompresor. <strong>Maska za klimu</strong> od plastificiranog lima 1,5 mm deluje kao stalna barijera – jedinica ostaje zaštićena bez obzira na vremenske uslove."
+        ]
+      },
+      {
+        "naslov": "Kada klima radi u režimu grejanja",
+        "pasusi": [
+          "Česta nedoumica je da li maska smeta radu klime tokom grejanja. Ne smeta – naše maske se izrađuju sa perforacijama i rasporedom otvora koji obezbeđuju neometan protok vazduha, tako da uređaj normalno radi i u režimu grejanja i u režimu hlađenja. Jedina razlika je što jedinica sada radi zaštićena od direktnog uticaja snega i leda. Detaljnije o tome kako perforacije i pravilna ugradnja čuvaju efikasnost pročitajte u tekstu <a href=\"/novosti/da-li-maska-za-klimu-smanjuje-efikasnost-klime\" class=\"text-gray-900 font-semibold hover:underline\">da li maska za klimu smanjuje efikasnost rada klime</a>."
+        ]
+      },
+      {
+        "naslov": "Izrada i dostava pred zimu",
+        "pasusi": [
+          "Postavljanje maske van sezone ima i praktičnu prednost – nema gužve. U proleće, kada temperature skoče, poručuje se najviše maski i rokovi izrade se produžavaju. Ako naručite sada, rok izrade standardnog modela je 5–7 radnih dana, a dostava kurirskom službom širom Srbije traje dodatnih 1–2 dana.",
+          "Ako živite u zgradi ili kući gde je spoljna jedinica vidljiva sa ulične fasade, vredi pogledati i naš tekst o <a href=\"/zakon-o-klimama-na-fasadi\" class=\"text-gray-900 font-semibold hover:underline\">izmenama Zakona o planiranju i izgradnji</a> – rokovi za usklađivanje fasada i dalje traju, a jesen je dobro vreme da se to reši pre zimskih meseci."
+        ]
+      },
+      {
+        "naslov": "Mere pre poručivanja",
+        "pasusi": [
+          "Pre poručivanja izmerite tačne dimenzije vaše spoljne jedinice – pogledajte tabelu preporučenih mera za <a href=\"/maska-za-klimu-12-18-24\" class=\"text-gray-900 font-semibold hover:underline\">klima uređaje jačine 12, 18 i 24</a> ili nam pošaljite mere direktno za izradu <a href=\"/maske-za-klimu-po-meri\" class=\"text-gray-900 font-semibold hover:underline\">maske po meri</a>."
+        ],
+        "fotografija": {
+          "slika": "assets/kako-izmeriti-sirinu-klime-800.webp",
+          "alt": "Merenje ukupne širine spoljne jedinice od jedne do druge ivice",
+          "sirina": 800,
+          "visina": 800
+        }
+      }
     ],
     "faq": [
       {
@@ -157,12 +326,35 @@
     "slikaWidth": 869,
     "slikaHeight": 829,
     "sadrzaj": [
-      "Pre svake porudžbine, gotovo svaki kupac postavi isto pitanje: da li <strong>maska za klimu</strong> remeti rad spoljne jedinice i smanjuje učinak hlađenja ili grejanja? Odgovor zavisi isključivo od dizajna maske – i to je razlika koja se retko objašnjava na prodajnim sajtovima.",
-      "Spoljna jedinica klima uređaja radi tako što kroz lamele uvlači vazduh, provodi ga preko izmenjivača i izbacuje ga sa druge strane. Ako se taj protok ozbiljno ograniči, uređaj mora duže i teže da radi, troši više struje, a u ekstremnim slučajevima se i pregreje. Zato je jedino pitanje koje je zaista bitno – da li kućište koje stavljate preko jedinice ostavlja dovoljno otvorenog prostora za taj vazduh.",
-      "Ovde se prave prave <strong>maske za klimu</strong> razlikuju od improvizovanih rešenja. Kod nas se svaki model CNC seče sa gustim rasporedom perforacija po celoj površini – šara nije samo dekorativna, već je proračunata tako da ostane dovoljno otvorenog prostora za nesmetan ulaz i izlaz vazduha. Problemi sa efikasnošću nastaju kod domaći izrađenih ili punih, nezaperforiranih poklopaca i sanduka koji zatvaraju jedinicu sa svih strana bez ijednog otvora – to jeste loše rešenje, ali nema veze sa pravilno projektovanom maskom.",
-      "Isto važi i za termine koje ljudi često koriste kada traže ovakvo rešenje – <strong>zaštitna rešetka za klimu</strong>, <strong>poklopac za spoljnu jedinicu</strong> ili <strong>nadstrešnica za klimu</strong>. Svi opisuju istu ideju, zaštitu i estetsko uređenje spoljne jedinice, ali kvalitet izvedbe (perforacija, materijal, tačnost dimenzija) je ono što određuje da li će uređaj raditi normalno ili ne – ne naziv proizvoda.",
-      "Bitna je i sama ugradnja. Masku uvek izrađujemo po tačnim dimenzijama vaše <a href=\"/maska-za-klimu-12-18-24\" class=\"text-gray-900 font-semibold hover:underline\">spoljne jedinice, u zavisnosti od snage klima uređaja</a> (12, 18 ili 24), tako da ne naleže direktno na stranu sa koje jedinica izbacuje vazduh. Ako vam je potrebna maska za nestandardne dimenzije ili neuobičajen raspored jedinice (ugao, zid, terasa), radimo i <a href=\"/maske-za-klimu-po-meri\" class=\"text-gray-900 font-semibold hover:underline\">izradu po meri</a> kako bi razmak i protok vazduha ostali ispravni.",
-      "Ukratko: dobro projektovana <a href=\"/maska-za-klimu-spolja\" class=\"text-gray-900 font-semibold hover:underline\">maska za klimu spolja</a> ne utiče na hlađenje ni na grejanje – štiti uređaj od kiše, snega i UV zračenja, a fasadu čini urednijom, dok uređaj radi potpuno normalno."
+      "Pre svake porudžbine, gotovo svaki kupac postavi isto pitanje: da li <strong>maska za klimu</strong> remeti rad spoljne jedinice i smanjuje učinak hlađenja ili grejanja? Odgovor zavisi isključivo od dizajna maske – i to je razlika koja se retko objašnjava na prodajnim sajtovima."
+    ],
+    "poglavlja": [
+      {
+        "naslov": "Kako vazduh prolazi kroz jedinicu",
+        "pasusi": [
+          "Spoljna jedinica klima uređaja radi tako što kroz lamele uvlači vazduh, provodi ga preko izmenjivača i izbacuje ga sa druge strane. Ako se taj protok ozbiljno ograniči, uređaj mora duže i teže da radi, troši više struje, a u ekstremnim slučajevima se i pregreje. Zato je jedino pitanje koje je zaista bitno – da li kućište koje stavljate preko jedinice ostavlja dovoljno otvorenog prostora za taj vazduh."
+        ]
+      },
+      {
+        "naslov": "Zašto je važan raspored otvora",
+        "pasusi": [
+          "Ovde se prave prave <strong>maske za klimu</strong> razlikuju od improvizovanih rešenja. Kod nas se svaki model CNC seče sa gustim rasporedom perforacija po celoj površini – šara nije samo dekorativna, već je proračunata tako da ostane dovoljno otvorenog prostora za nesmetan ulaz i izlaz vazduha. Problemi sa efikasnošću nastaju kod domaći izrađenih ili punih, nezaperforiranih poklopaca i sanduka koji zatvaraju jedinicu sa svih strana bez ijednog otvora – to jeste loše rešenje, ali nema veze sa pravilno projektovanom maskom.",
+          "Isto važi i za termine koje ljudi često koriste kada traže ovakvo rešenje – <strong>zaštitna rešetka za klimu</strong>, <strong>poklopac za spoljnu jedinicu</strong> ili <strong>nadstrešnica za klimu</strong>. Svi opisuju istu ideju, zaštitu i estetsko uređenje spoljne jedinice, ali kvalitet izvedbe (perforacija, materijal, tačnost dimenzija) je ono što određuje da li će uređaj raditi normalno ili ne – ne naziv proizvoda."
+        ]
+      },
+      {
+        "naslov": "Razmak između maske i uređaja",
+        "pasusi": [
+          "Bitna je i sama ugradnja. Masku uvek izrađujemo po tačnim dimenzijama vaše <a href=\"/maska-za-klimu-12-18-24\" class=\"text-gray-900 font-semibold hover:underline\">spoljne jedinice, u zavisnosti od snage klima uređaja</a> (12, 18 ili 24), tako da ne naleže direktno na stranu sa koje jedinica izbacuje vazduh. Ako vam je potrebna maska za nestandardne dimenzije ili neuobičajen raspored jedinice (ugao, zid, terasa), radimo i <a href=\"/maske-za-klimu-po-meri\" class=\"text-gray-900 font-semibold hover:underline\">izradu po meri</a> kako bi razmak i protok vazduha ostali ispravni.",
+          "Ukratko: dobro projektovana <a href=\"/maska-za-klimu-spolja\" class=\"text-gray-900 font-semibold hover:underline\">maska za klimu spolja</a> ne utiče na hlađenje ni na grejanje – štiti uređaj od kiše, snega i UV zračenja, a fasadu čini urednijom, dok uređaj radi potpuno normalno."
+        ],
+        "fotografija": {
+          "slika": "assets/kako-izmeriti-dubinu-klime-800.webp",
+          "alt": "Bočni pogled na spoljnu jedinicu sa označenom dubinom od zida do prednje ivice",
+          "sirina": 800,
+          "visina": 800
+        }
+      }
     ],
     "faq": [
       {
